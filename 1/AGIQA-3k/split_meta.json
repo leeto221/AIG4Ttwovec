@@ -1,0 +1,5 @@
+{
+  "dataset": "AGIQA-3K",
+  "fold_ids": "1..10",
+  "files_per_fold": ["train.csv", "val.csv"]
+}
