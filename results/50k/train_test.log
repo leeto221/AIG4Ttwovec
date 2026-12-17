@@ -1,0 +1,1792 @@
+------------------------------log------------------------------
+Create 10 splits from ./Database/full/EvalMi50K_full.jsonl -> ./Database/50K
+Fold 1: train=40320 val=10080
+Fold 2: train=40320 val=10080
+Fold 3: train=40320 val=10080
+Fold 4: train=40320 val=10080
+Fold 5: train=40320 val=10080
+Fold 6: train=40320 val=10080
+Fold 7: train=40320 val=10080
+Fold 8: train=40320 val=10080
+Fold 9: train=40320 val=10080
+Fold 10: train=40320 val=10080
+Split metadata saved to: ./Database/50K/split_meta.json
+
+============================================================
+Session 1/10
+============================================================
+
+Epoch 0 finished | Loss:0.1462 Q:0.0674 A:0.0788
+Eval - Quality SRCC:0.8647 PLCC:0.8951 | Alignment SRCC:0.8223 PLCC:0.8409 | Q:0.8799 A:0.8316 QA:1.7115
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 1 finished | Loss:0.1152 Q:0.0533 A:0.0619
+Eval - Quality SRCC:0.8802 PLCC:0.9065 | Alignment SRCC:0.8536 PLCC:0.8708 | Q:0.8934 A:0.8622 QA:1.7556
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 2 finished | Loss:0.1051 Q:0.0492 A:0.0559
+Eval - Quality SRCC:0.8898 PLCC:0.9120 | Alignment SRCC:0.8655 PLCC:0.8782 | Q:0.9009 A:0.8718 QA:1.7727
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 3 finished | Loss:0.0971 Q:0.0461 A:0.0510
+Eval - Quality SRCC:0.8909 PLCC:0.9152 | Alignment SRCC:0.8724 PLCC:0.8864 | Q:0.9030 A:0.8794 QA:1.7824
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 4 finished | Loss:0.0904 Q:0.0433 A:0.0471
+Eval - Quality SRCC:0.8928 PLCC:0.9148 | Alignment SRCC:0.8722 PLCC:0.8825 | Q:0.9038 A:0.8774 QA:1.7812
+No improvement for 1/10 epochs
+Epoch 5 finished | Loss:0.0866 Q:0.0418 A:0.0448
+Eval - Quality SRCC:0.8937 PLCC:0.9171 | Alignment SRCC:0.8720 PLCC:0.8850 | Q:0.9054 A:0.8785 QA:1.7839
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 6 finished | Loss:0.0821 Q:0.0398 A:0.0423
+Eval - Quality SRCC:0.8973 PLCC:0.9198 | Alignment SRCC:0.8777 PLCC:0.8914 | Q:0.9086 A:0.8845 QA:1.7931
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 7 finished | Loss:0.0783 Q:0.0382 A:0.0401
+Eval - Quality SRCC:0.8988 PLCC:0.9211 | Alignment SRCC:0.8800 PLCC:0.8938 | Q:0.9100 A:0.8869 QA:1.7969
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 8 finished | Loss:0.0752 Q:0.0368 A:0.0385
+Eval - Quality SRCC:0.8983 PLCC:0.9209 | Alignment SRCC:0.8763 PLCC:0.8905 | Q:0.9096 A:0.8834 QA:1.7930
+No improvement for 1/10 epochs
+Epoch 9 finished | Loss:0.0727 Q:0.0356 A:0.0371
+Eval - Quality SRCC:0.9015 PLCC:0.9224 | Alignment SRCC:0.8824 PLCC:0.8975 | Q:0.9120 A:0.8899 QA:1.8019
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 10 finished | Loss:0.0702 Q:0.0344 A:0.0358
+Eval - Quality SRCC:0.9019 PLCC:0.9219 | Alignment SRCC:0.8830 PLCC:0.8971 | Q:0.9119 A:0.8901 QA:1.8020
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 11 finished | Loss:0.0679 Q:0.0334 A:0.0345
+Eval - Quality SRCC:0.8988 PLCC:0.9223 | Alignment SRCC:0.8822 PLCC:0.8979 | Q:0.9105 A:0.8901 QA:1.8006
+No improvement for 1/10 epochs
+Epoch 12 finished | Loss:0.0659 Q:0.0325 A:0.0334
+Eval - Quality SRCC:0.9002 PLCC:0.9228 | Alignment SRCC:0.8829 PLCC:0.8959 | Q:0.9115 A:0.8894 QA:1.8009
+No improvement for 2/10 epochs
+Epoch 13 finished | Loss:0.0646 Q:0.0316 A:0.0329
+Eval - Quality SRCC:0.9030 PLCC:0.9234 | Alignment SRCC:0.8864 PLCC:0.9000 | Q:0.9132 A:0.8932 QA:1.8064
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 14 finished | Loss:0.0627 Q:0.0307 A:0.0321
+Eval - Quality SRCC:0.9026 PLCC:0.9237 | Alignment SRCC:0.8851 PLCC:0.8998 | Q:0.9132 A:0.8924 QA:1.8056
+No improvement for 1/10 epochs
+Epoch 15 finished | Loss:0.0612 Q:0.0300 A:0.0311
+Eval - Quality SRCC:0.8980 PLCC:0.9215 | Alignment SRCC:0.8840 PLCC:0.8992 | Q:0.9097 A:0.8916 QA:1.8013
+No improvement for 2/10 epochs
+Epoch 16 finished | Loss:0.0594 Q:0.0292 A:0.0302
+Eval - Quality SRCC:0.9021 PLCC:0.9243 | Alignment SRCC:0.8867 PLCC:0.9019 | Q:0.9132 A:0.8943 QA:1.8075
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 17 finished | Loss:0.0580 Q:0.0284 A:0.0297
+Eval - Quality SRCC:0.8996 PLCC:0.9215 | Alignment SRCC:0.8865 PLCC:0.9015 | Q:0.9105 A:0.8940 QA:1.8045
+No improvement for 1/10 epochs
+Epoch 18 finished | Loss:0.0570 Q:0.0280 A:0.0290
+Eval - Quality SRCC:0.9003 PLCC:0.9233 | Alignment SRCC:0.8860 PLCC:0.9015 | Q:0.9118 A:0.8938 QA:1.8056
+No improvement for 2/10 epochs
+Epoch 19 finished | Loss:0.0551 Q:0.0271 A:0.0280
+Eval - Quality SRCC:0.8984 PLCC:0.9212 | Alignment SRCC:0.8863 PLCC:0.9009 | Q:0.9098 A:0.8936 QA:1.8034
+No improvement for 3/10 epochs
+Epoch 20 finished | Loss:0.0540 Q:0.0267 A:0.0274
+Eval - Quality SRCC:0.9028 PLCC:0.9244 | Alignment SRCC:0.8874 PLCC:0.9024 | Q:0.9136 A:0.8949 QA:1.8085
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 21 finished | Loss:0.0531 Q:0.0260 A:0.0271
+Eval - Quality SRCC:0.9023 PLCC:0.9239 | Alignment SRCC:0.8895 PLCC:0.9041 | Q:0.9131 A:0.8968 QA:1.8099
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 22 finished | Loss:0.0518 Q:0.0254 A:0.0264
+Eval - Quality SRCC:0.8996 PLCC:0.9216 | Alignment SRCC:0.8869 PLCC:0.9013 | Q:0.9106 A:0.8941 QA:1.8047
+No improvement for 1/10 epochs
+Epoch 23 finished | Loss:0.0512 Q:0.0249 A:0.0262
+Eval - Quality SRCC:0.9003 PLCC:0.9221 | Alignment SRCC:0.8835 PLCC:0.8984 | Q:0.9112 A:0.8909 QA:1.8022
+No improvement for 2/10 epochs
+Epoch 24 finished | Loss:0.0502 Q:0.0246 A:0.0256
+Eval - Quality SRCC:0.9009 PLCC:0.9226 | Alignment SRCC:0.8906 PLCC:0.9042 | Q:0.9118 A:0.8974 QA:1.8092
+No improvement for 3/10 epochs
+Epoch 25 finished | Loss:0.0491 Q:0.0240 A:0.0251
+Eval - Quality SRCC:0.9003 PLCC:0.9222 | Alignment SRCC:0.8875 PLCC:0.9014 | Q:0.9112 A:0.8945 QA:1.8057
+No improvement for 4/10 epochs
+Epoch 26 finished | Loss:0.0480 Q:0.0236 A:0.0244
+Eval - Quality SRCC:0.9030 PLCC:0.9238 | Alignment SRCC:0.8899 PLCC:0.9050 | Q:0.9134 A:0.8975 QA:1.8108
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_1/best.pth
+Epoch 27 finished | Loss:0.0469 Q:0.0229 A:0.0240
+Eval - Quality SRCC:0.9007 PLCC:0.9216 | Alignment SRCC:0.8893 PLCC:0.9040 | Q:0.9111 A:0.8966 QA:1.8078
+No improvement for 1/10 epochs
+Epoch 28 finished | Loss:0.0462 Q:0.0226 A:0.0236
+Eval - Quality SRCC:0.9000 PLCC:0.9215 | Alignment SRCC:0.8888 PLCC:0.9020 | Q:0.9108 A:0.8954 QA:1.8062
+No improvement for 2/10 epochs
+Epoch 29 finished | Loss:0.0455 Q:0.0221 A:0.0235
+Eval - Quality SRCC:0.9008 PLCC:0.9222 | Alignment SRCC:0.8884 PLCC:0.9034 | Q:0.9115 A:0.8959 QA:1.8074
+No improvement for 3/10 epochs
+Epoch 30 finished | Loss:0.0449 Q:0.0219 A:0.0230
+Eval - Quality SRCC:0.9014 PLCC:0.9226 | Alignment SRCC:0.8879 PLCC:0.9021 | Q:0.9120 A:0.8950 QA:1.8070
+No improvement for 4/10 epochs
+Epoch 31 finished | Loss:0.0440 Q:0.0215 A:0.0225
+Eval - Quality SRCC:0.9024 PLCC:0.9241 | Alignment SRCC:0.8899 PLCC:0.9042 | Q:0.9132 A:0.8970 QA:1.8103
+No improvement for 5/10 epochs
+Epoch 32 finished | Loss:0.0432 Q:0.0211 A:0.0220
+Eval - Quality SRCC:0.9013 PLCC:0.9233 | Alignment SRCC:0.8883 PLCC:0.9028 | Q:0.9123 A:0.8955 QA:1.8079
+No improvement for 6/10 epochs
+Epoch 33 finished | Loss:0.0426 Q:0.0208 A:0.0218
+Eval - Quality SRCC:0.9003 PLCC:0.9224 | Alignment SRCC:0.8881 PLCC:0.9010 | Q:0.9113 A:0.8946 QA:1.8059
+No improvement for 7/10 epochs
+Epoch 34 finished | Loss:0.0419 Q:0.0206 A:0.0213
+Eval - Quality SRCC:0.8998 PLCC:0.9226 | Alignment SRCC:0.8900 PLCC:0.9042 | Q:0.9112 A:0.8971 QA:1.8083
+No improvement for 8/10 epochs
+Epoch 35 finished | Loss:0.0415 Q:0.0203 A:0.0212
+Eval - Quality SRCC:0.9017 PLCC:0.9235 | Alignment SRCC:0.8875 PLCC:0.9026 | Q:0.9126 A:0.8951 QA:1.8077
+No improvement for 9/10 epochs
+Epoch 36 finished | Loss:0.0410 Q:0.0198 A:0.0212
+Eval - Quality SRCC:0.9009 PLCC:0.9227 | Alignment SRCC:0.8900 PLCC:0.9041 | Q:0.9118 A:0.8971 QA:1.8089
+No improvement for 10/10 epochs
+Early stopping at epoch 36 (QA score not improved for 10 epochs)
+Session 1 best epoch:26 | Q:0.9134 A:0.8975 QA:1.8108
+
+============================================================
+Session 2/10
+============================================================
+
+Epoch 0 finished | Loss:0.1447 Q:0.0656 A:0.0791
+Eval - Quality SRCC:0.8652 PLCC:0.8974 | Alignment SRCC:0.8311 PLCC:0.8444 | Q:0.8813 A:0.8378 QA:1.7191
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 1 finished | Loss:0.1164 Q:0.0537 A:0.0627
+Eval - Quality SRCC:0.8729 PLCC:0.9002 | Alignment SRCC:0.8402 PLCC:0.8504 | Q:0.8865 A:0.8453 QA:1.7318
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 2 finished | Loss:0.1056 Q:0.0492 A:0.0565
+Eval - Quality SRCC:0.8830 PLCC:0.9078 | Alignment SRCC:0.8525 PLCC:0.8631 | Q:0.8954 A:0.8578 QA:1.7531
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 3 finished | Loss:0.0981 Q:0.0464 A:0.0516
+Eval - Quality SRCC:0.8879 PLCC:0.9128 | Alignment SRCC:0.8647 PLCC:0.8760 | Q:0.9003 A:0.8704 QA:1.7707
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 4 finished | Loss:0.0925 Q:0.0439 A:0.0486
+Eval - Quality SRCC:0.8919 PLCC:0.9153 | Alignment SRCC:0.8714 PLCC:0.8826 | Q:0.9036 A:0.8770 QA:1.7806
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 5 finished | Loss:0.0881 Q:0.0422 A:0.0459
+Eval - Quality SRCC:0.8929 PLCC:0.9166 | Alignment SRCC:0.8660 PLCC:0.8775 | Q:0.9048 A:0.8718 QA:1.7765
+No improvement for 1/10 epochs
+Epoch 6 finished | Loss:0.0840 Q:0.0405 A:0.0435
+Eval - Quality SRCC:0.8947 PLCC:0.9171 | Alignment SRCC:0.8730 PLCC:0.8818 | Q:0.9059 A:0.8774 QA:1.7833
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 7 finished | Loss:0.0807 Q:0.0390 A:0.0416
+Eval - Quality SRCC:0.8969 PLCC:0.9200 | Alignment SRCC:0.8741 PLCC:0.8873 | Q:0.9085 A:0.8807 QA:1.7891
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 8 finished | Loss:0.0785 Q:0.0380 A:0.0405
+Eval - Quality SRCC:0.8952 PLCC:0.9184 | Alignment SRCC:0.8721 PLCC:0.8858 | Q:0.9068 A:0.8789 QA:1.7858
+No improvement for 1/10 epochs
+Epoch 9 finished | Loss:0.0762 Q:0.0370 A:0.0392
+Eval - Quality SRCC:0.8949 PLCC:0.9173 | Alignment SRCC:0.8765 PLCC:0.8885 | Q:0.9061 A:0.8825 QA:1.7886
+No improvement for 2/10 epochs
+Epoch 10 finished | Loss:0.0726 Q:0.0353 A:0.0373
+Eval - Quality SRCC:0.8983 PLCC:0.9201 | Alignment SRCC:0.8775 PLCC:0.8885 | Q:0.9092 A:0.8830 QA:1.7921
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 11 finished | Loss:0.0706 Q:0.0345 A:0.0361
+Eval - Quality SRCC:0.8979 PLCC:0.9203 | Alignment SRCC:0.8821 PLCC:0.8939 | Q:0.9091 A:0.8880 QA:1.7971
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 12 finished | Loss:0.0687 Q:0.0336 A:0.0351
+Eval - Quality SRCC:0.8975 PLCC:0.9201 | Alignment SRCC:0.8825 PLCC:0.8920 | Q:0.9088 A:0.8873 QA:1.7960
+No improvement for 1/10 epochs
+Epoch 13 finished | Loss:0.0669 Q:0.0327 A:0.0342
+Eval - Quality SRCC:0.8985 PLCC:0.9208 | Alignment SRCC:0.8821 PLCC:0.8928 | Q:0.9097 A:0.8875 QA:1.7972
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 14 finished | Loss:0.0646 Q:0.0316 A:0.0330
+Eval - Quality SRCC:0.8953 PLCC:0.9196 | Alignment SRCC:0.8806 PLCC:0.8932 | Q:0.9075 A:0.8869 QA:1.7944
+No improvement for 1/10 epochs
+Epoch 15 finished | Loss:0.0631 Q:0.0310 A:0.0321
+Eval - Quality SRCC:0.8974 PLCC:0.9192 | Alignment SRCC:0.8792 PLCC:0.8912 | Q:0.9083 A:0.8852 QA:1.7935
+No improvement for 2/10 epochs
+Epoch 16 finished | Loss:0.0613 Q:0.0301 A:0.0312
+Eval - Quality SRCC:0.8968 PLCC:0.9191 | Alignment SRCC:0.8791 PLCC:0.8902 | Q:0.9079 A:0.8846 QA:1.7925
+No improvement for 3/10 epochs
+Epoch 17 finished | Loss:0.0605 Q:0.0296 A:0.0309
+Eval - Quality SRCC:0.8990 PLCC:0.9209 | Alignment SRCC:0.8845 PLCC:0.8975 | Q:0.9100 A:0.8910 QA:1.8010
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 18 finished | Loss:0.0589 Q:0.0288 A:0.0301
+Eval - Quality SRCC:0.9000 PLCC:0.9217 | Alignment SRCC:0.8809 PLCC:0.8937 | Q:0.9109 A:0.8873 QA:1.7981
+No improvement for 1/10 epochs
+Epoch 19 finished | Loss:0.0582 Q:0.0284 A:0.0298
+Eval - Quality SRCC:0.8979 PLCC:0.9200 | Alignment SRCC:0.8836 PLCC:0.8969 | Q:0.9089 A:0.8902 QA:1.7992
+No improvement for 2/10 epochs
+Epoch 20 finished | Loss:0.0567 Q:0.0278 A:0.0289
+Eval - Quality SRCC:0.8992 PLCC:0.9213 | Alignment SRCC:0.8797 PLCC:0.8925 | Q:0.9102 A:0.8861 QA:1.7964
+No improvement for 3/10 epochs
+Epoch 21 finished | Loss:0.0552 Q:0.0272 A:0.0280
+Eval - Quality SRCC:0.8965 PLCC:0.9193 | Alignment SRCC:0.8803 PLCC:0.8913 | Q:0.9079 A:0.8858 QA:1.7937
+No improvement for 4/10 epochs
+Epoch 22 finished | Loss:0.0545 Q:0.0268 A:0.0278
+Eval - Quality SRCC:0.9009 PLCC:0.9224 | Alignment SRCC:0.8807 PLCC:0.8928 | Q:0.9117 A:0.8867 QA:1.7984
+No improvement for 5/10 epochs
+Epoch 23 finished | Loss:0.0526 Q:0.0258 A:0.0268
+Eval - Quality SRCC:0.8983 PLCC:0.9212 | Alignment SRCC:0.8800 PLCC:0.8932 | Q:0.9097 A:0.8866 QA:1.7963
+No improvement for 6/10 epochs
+Epoch 24 finished | Loss:0.0519 Q:0.0253 A:0.0266
+Eval - Quality SRCC:0.8978 PLCC:0.9209 | Alignment SRCC:0.8799 PLCC:0.8905 | Q:0.9093 A:0.8852 QA:1.7945
+No improvement for 7/10 epochs
+Epoch 25 finished | Loss:0.0516 Q:0.0251 A:0.0265
+Eval - Quality SRCC:0.8990 PLCC:0.9209 | Alignment SRCC:0.8838 PLCC:0.8947 | Q:0.9100 A:0.8893 QA:1.7992
+No improvement for 8/10 epochs
+Epoch 26 finished | Loss:0.0507 Q:0.0248 A:0.0259
+Eval - Quality SRCC:0.8991 PLCC:0.9209 | Alignment SRCC:0.8837 PLCC:0.8946 | Q:0.9100 A:0.8892 QA:1.7991
+No improvement for 9/10 epochs
+Epoch 27 finished | Loss:0.0493 Q:0.0241 A:0.0252
+Eval - Quality SRCC:0.8987 PLCC:0.9206 | Alignment SRCC:0.8855 PLCC:0.8973 | Q:0.9096 A:0.8914 QA:1.8011
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 28 finished | Loss:0.0483 Q:0.0237 A:0.0246
+Eval - Quality SRCC:0.8969 PLCC:0.9192 | Alignment SRCC:0.8808 PLCC:0.8920 | Q:0.9080 A:0.8864 QA:1.7944
+No improvement for 1/10 epochs
+Epoch 29 finished | Loss:0.0478 Q:0.0238 A:0.0240
+Eval - Quality SRCC:0.8990 PLCC:0.9206 | Alignment SRCC:0.8813 PLCC:0.8927 | Q:0.9098 A:0.8870 QA:1.7968
+No improvement for 2/10 epochs
+Epoch 30 finished | Loss:0.0471 Q:0.0234 A:0.0237
+Eval - Quality SRCC:0.8993 PLCC:0.9204 | Alignment SRCC:0.8808 PLCC:0.8926 | Q:0.9098 A:0.8867 QA:1.7965
+No improvement for 3/10 epochs
+Epoch 31 finished | Loss:0.0470 Q:0.0229 A:0.0241
+Eval - Quality SRCC:0.8974 PLCC:0.9191 | Alignment SRCC:0.8802 PLCC:0.8920 | Q:0.9082 A:0.8861 QA:1.7943
+No improvement for 4/10 epochs
+Epoch 32 finished | Loss:0.0455 Q:0.0223 A:0.0232
+Eval - Quality SRCC:0.8980 PLCC:0.9206 | Alignment SRCC:0.8839 PLCC:0.8954 | Q:0.9093 A:0.8896 QA:1.7989
+No improvement for 5/10 epochs
+Epoch 33 finished | Loss:0.0451 Q:0.0220 A:0.0232
+Eval - Quality SRCC:0.8992 PLCC:0.9210 | Alignment SRCC:0.8854 PLCC:0.8971 | Q:0.9101 A:0.8912 QA:1.8013
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 34 finished | Loss:0.0440 Q:0.0216 A:0.0224
+Eval - Quality SRCC:0.8987 PLCC:0.9206 | Alignment SRCC:0.8830 PLCC:0.8966 | Q:0.9097 A:0.8898 QA:1.7995
+No improvement for 1/10 epochs
+Epoch 35 finished | Loss:0.0423 Q:0.0213 A:0.0209
+Eval - Quality SRCC:0.8981 PLCC:0.9207 | Alignment SRCC:0.8844 PLCC:0.8965 | Q:0.9094 A:0.8904 QA:1.7999
+No improvement for 2/10 epochs
+Epoch 36 finished | Loss:0.0411 Q:0.0210 A:0.0202
+Eval - Quality SRCC:0.8991 PLCC:0.9205 | Alignment SRCC:0.8836 PLCC:0.8971 | Q:0.9098 A:0.8904 QA:1.8002
+No improvement for 3/10 epochs
+Epoch 37 finished | Loss:0.0402 Q:0.0205 A:0.0197
+Eval - Quality SRCC:0.9007 PLCC:0.9215 | Alignment SRCC:0.8841 PLCC:0.8967 | Q:0.9111 A:0.8904 QA:1.8015
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 38 finished | Loss:0.0400 Q:0.0203 A:0.0198
+Eval - Quality SRCC:0.8993 PLCC:0.9210 | Alignment SRCC:0.8842 PLCC:0.8967 | Q:0.9102 A:0.8905 QA:1.8007
+No improvement for 1/10 epochs
+Epoch 39 finished | Loss:0.0391 Q:0.0200 A:0.0191
+Eval - Quality SRCC:0.8994 PLCC:0.9207 | Alignment SRCC:0.8803 PLCC:0.8931 | Q:0.9101 A:0.8867 QA:1.7968
+No improvement for 2/10 epochs
+Epoch 40 finished | Loss:0.0384 Q:0.0196 A:0.0187
+Eval - Quality SRCC:0.8990 PLCC:0.9213 | Alignment SRCC:0.8851 PLCC:0.8985 | Q:0.9102 A:0.8918 QA:1.8020
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 41 finished | Loss:0.0374 Q:0.0192 A:0.0182
+Eval - Quality SRCC:0.8984 PLCC:0.9203 | Alignment SRCC:0.8825 PLCC:0.8961 | Q:0.9094 A:0.8893 QA:1.7987
+No improvement for 1/10 epochs
+Epoch 42 finished | Loss:0.0372 Q:0.0192 A:0.0179
+Eval - Quality SRCC:0.8992 PLCC:0.9204 | Alignment SRCC:0.8835 PLCC:0.8970 | Q:0.9098 A:0.8903 QA:1.8001
+No improvement for 2/10 epochs
+Epoch 43 finished | Loss:0.0363 Q:0.0187 A:0.0176
+Eval - Quality SRCC:0.8985 PLCC:0.9206 | Alignment SRCC:0.8831 PLCC:0.8971 | Q:0.9096 A:0.8901 QA:1.7997
+No improvement for 3/10 epochs
+Epoch 44 finished | Loss:0.0357 Q:0.0184 A:0.0173
+Eval - Quality SRCC:0.8992 PLCC:0.9210 | Alignment SRCC:0.8854 PLCC:0.8981 | Q:0.9101 A:0.8918 QA:1.8019
+No improvement for 4/10 epochs
+Epoch 45 finished | Loss:0.0352 Q:0.0182 A:0.0170
+Eval - Quality SRCC:0.8981 PLCC:0.9201 | Alignment SRCC:0.8835 PLCC:0.8975 | Q:0.9091 A:0.8905 QA:1.7996
+No improvement for 5/10 epochs
+Epoch 46 finished | Loss:0.0349 Q:0.0181 A:0.0168
+Eval - Quality SRCC:0.8994 PLCC:0.9214 | Alignment SRCC:0.8859 PLCC:0.8993 | Q:0.9104 A:0.8926 QA:1.8030
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 47 finished | Loss:0.0339 Q:0.0174 A:0.0165
+Eval - Quality SRCC:0.9000 PLCC:0.9223 | Alignment SRCC:0.8869 PLCC:0.9008 | Q:0.9112 A:0.8939 QA:1.8050
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 48 finished | Loss:0.0336 Q:0.0173 A:0.0163
+Eval - Quality SRCC:0.8985 PLCC:0.9211 | Alignment SRCC:0.8855 PLCC:0.8994 | Q:0.9098 A:0.8925 QA:1.8023
+No improvement for 1/10 epochs
+Epoch 49 finished | Loss:0.0329 Q:0.0170 A:0.0159
+Eval - Quality SRCC:0.8990 PLCC:0.9211 | Alignment SRCC:0.8858 PLCC:0.9002 | Q:0.9100 A:0.8930 QA:1.8031
+No improvement for 2/10 epochs
+Epoch 50 finished | Loss:0.0324 Q:0.0168 A:0.0156
+Eval - Quality SRCC:0.9011 PLCC:0.9226 | Alignment SRCC:0.8864 PLCC:0.9009 | Q:0.9118 A:0.8937 QA:1.8055
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 51 finished | Loss:0.0318 Q:0.0165 A:0.0153
+Eval - Quality SRCC:0.9003 PLCC:0.9220 | Alignment SRCC:0.8846 PLCC:0.8991 | Q:0.9111 A:0.8918 QA:1.8030
+No improvement for 1/10 epochs
+Epoch 52 finished | Loss:0.0316 Q:0.0162 A:0.0153
+Eval - Quality SRCC:0.9004 PLCC:0.9226 | Alignment SRCC:0.8851 PLCC:0.8987 | Q:0.9115 A:0.8919 QA:1.8034
+No improvement for 2/10 epochs
+Epoch 53 finished | Loss:0.0311 Q:0.0160 A:0.0151
+Eval - Quality SRCC:0.9000 PLCC:0.9224 | Alignment SRCC:0.8874 PLCC:0.9020 | Q:0.9112 A:0.8947 QA:1.8059
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 54 finished | Loss:0.0306 Q:0.0158 A:0.0148
+Eval - Quality SRCC:0.9000 PLCC:0.9222 | Alignment SRCC:0.8867 PLCC:0.9002 | Q:0.9111 A:0.8934 QA:1.8045
+No improvement for 1/10 epochs
+Epoch 55 finished | Loss:0.0303 Q:0.0156 A:0.0147
+Eval - Quality SRCC:0.9005 PLCC:0.9226 | Alignment SRCC:0.8859 PLCC:0.9006 | Q:0.9115 A:0.8933 QA:1.8048
+No improvement for 2/10 epochs
+Epoch 56 finished | Loss:0.0297 Q:0.0153 A:0.0144
+Eval - Quality SRCC:0.9003 PLCC:0.9226 | Alignment SRCC:0.8876 PLCC:0.9017 | Q:0.9114 A:0.8946 QA:1.8061
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 57 finished | Loss:0.0294 Q:0.0151 A:0.0143
+Eval - Quality SRCC:0.9013 PLCC:0.9231 | Alignment SRCC:0.8884 PLCC:0.9023 | Q:0.9122 A:0.8953 QA:1.8075
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 58 finished | Loss:0.0289 Q:0.0149 A:0.0140
+Eval - Quality SRCC:0.8998 PLCC:0.9224 | Alignment SRCC:0.8872 PLCC:0.9012 | Q:0.9111 A:0.8942 QA:1.8053
+No improvement for 1/10 epochs
+Epoch 59 finished | Loss:0.0286 Q:0.0147 A:0.0138
+Eval - Quality SRCC:0.9013 PLCC:0.9234 | Alignment SRCC:0.8874 PLCC:0.9011 | Q:0.9123 A:0.8943 QA:1.8066
+No improvement for 2/10 epochs
+Epoch 60 finished | Loss:0.0281 Q:0.0145 A:0.0135
+Eval - Quality SRCC:0.9009 PLCC:0.9226 | Alignment SRCC:0.8888 PLCC:0.9026 | Q:0.9118 A:0.8957 QA:1.8074
+No improvement for 3/10 epochs
+Epoch 61 finished | Loss:0.0279 Q:0.0144 A:0.0135
+Eval - Quality SRCC:0.9014 PLCC:0.9234 | Alignment SRCC:0.8863 PLCC:0.8997 | Q:0.9124 A:0.8930 QA:1.8054
+No improvement for 4/10 epochs
+Epoch 62 finished | Loss:0.0277 Q:0.0143 A:0.0134
+Eval - Quality SRCC:0.9019 PLCC:0.9234 | Alignment SRCC:0.8888 PLCC:0.9020 | Q:0.9127 A:0.8954 QA:1.8081
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_2/best.pth
+Epoch 63 finished | Loss:0.0274 Q:0.0141 A:0.0133
+Eval - Quality SRCC:0.9022 PLCC:0.9237 | Alignment SRCC:0.8880 PLCC:0.9015 | Q:0.9129 A:0.8948 QA:1.8077
+No improvement for 1/10 epochs
+Epoch 64 finished | Loss:0.0270 Q:0.0138 A:0.0131
+Eval - Quality SRCC:0.9018 PLCC:0.9236 | Alignment SRCC:0.8869 PLCC:0.9011 | Q:0.9127 A:0.8940 QA:1.8067
+No improvement for 2/10 epochs
+Epoch 65 finished | Loss:0.0265 Q:0.0137 A:0.0128
+Eval - Quality SRCC:0.9014 PLCC:0.9232 | Alignment SRCC:0.8881 PLCC:0.9017 | Q:0.9123 A:0.8949 QA:1.8072
+No improvement for 3/10 epochs
+Epoch 66 finished | Loss:0.0262 Q:0.0136 A:0.0127
+Eval - Quality SRCC:0.9017 PLCC:0.9237 | Alignment SRCC:0.8885 PLCC:0.9022 | Q:0.9127 A:0.8953 QA:1.8080
+No improvement for 4/10 epochs
+Epoch 67 finished | Loss:0.0260 Q:0.0134 A:0.0126
+Eval - Quality SRCC:0.9020 PLCC:0.9234 | Alignment SRCC:0.8876 PLCC:0.9015 | Q:0.9127 A:0.8945 QA:1.8072
+No improvement for 5/10 epochs
+Epoch 68 finished | Loss:0.0257 Q:0.0132 A:0.0125
+Eval - Quality SRCC:0.9018 PLCC:0.9235 | Alignment SRCC:0.8868 PLCC:0.9015 | Q:0.9126 A:0.8941 QA:1.8068
+No improvement for 6/10 epochs
+Epoch 69 finished | Loss:0.0256 Q:0.0131 A:0.0125
+Eval - Quality SRCC:0.9012 PLCC:0.9231 | Alignment SRCC:0.8873 PLCC:0.9015 | Q:0.9121 A:0.8944 QA:1.8065
+No improvement for 7/10 epochs
+Epoch 70 finished | Loss:0.0253 Q:0.0131 A:0.0122
+Eval - Quality SRCC:0.9021 PLCC:0.9232 | Alignment SRCC:0.8872 PLCC:0.9012 | Q:0.9126 A:0.8942 QA:1.8068
+No improvement for 8/10 epochs
+Epoch 71 finished | Loss:0.0251 Q:0.0129 A:0.0122
+Eval - Quality SRCC:0.9016 PLCC:0.9230 | Alignment SRCC:0.8863 PLCC:0.9002 | Q:0.9123 A:0.8933 QA:1.8056
+No improvement for 9/10 epochs
+Epoch 72 finished | Loss:0.0249 Q:0.0128 A:0.0121
+Eval - Quality SRCC:0.9012 PLCC:0.9229 | Alignment SRCC:0.8862 PLCC:0.9005 | Q:0.9121 A:0.8933 QA:1.8054
+No improvement for 10/10 epochs
+Early stopping at epoch 72 (QA score not improved for 10 epochs)
+Session 2 best epoch:62 | Q:0.9127 A:0.8954 QA:1.8081
+
+============================================================
+Session 3/10
+============================================================
+
+Epoch 0 finished | Loss:0.1434 Q:0.0653 A:0.0782
+Eval - Quality SRCC:0.8561 PLCC:0.8898 | Alignment SRCC:0.8201 PLCC:0.8398 | Q:0.8730 A:0.8300 QA:1.7029
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 1 finished | Loss:0.1155 Q:0.0532 A:0.0623
+Eval - Quality SRCC:0.8713 PLCC:0.8977 | Alignment SRCC:0.8435 PLCC:0.8636 | Q:0.8845 A:0.8536 QA:1.7381
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 2 finished | Loss:0.1041 Q:0.0484 A:0.0557
+Eval - Quality SRCC:0.8774 PLCC:0.9049 | Alignment SRCC:0.8550 PLCC:0.8722 | Q:0.8912 A:0.8636 QA:1.7548
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 3 finished | Loss:0.0971 Q:0.0459 A:0.0512
+Eval - Quality SRCC:0.8830 PLCC:0.9093 | Alignment SRCC:0.8625 PLCC:0.8772 | Q:0.8962 A:0.8699 QA:1.7660
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 4 finished | Loss:0.0919 Q:0.0437 A:0.0482
+Eval - Quality SRCC:0.8849 PLCC:0.9102 | Alignment SRCC:0.8612 PLCC:0.8771 | Q:0.8975 A:0.8691 QA:1.7667
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 5 finished | Loss:0.0864 Q:0.0413 A:0.0451
+Eval - Quality SRCC:0.8896 PLCC:0.9136 | Alignment SRCC:0.8653 PLCC:0.8826 | Q:0.9016 A:0.8740 QA:1.7755
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 6 finished | Loss:0.0824 Q:0.0399 A:0.0425
+Eval - Quality SRCC:0.8920 PLCC:0.9148 | Alignment SRCC:0.8704 PLCC:0.8837 | Q:0.9034 A:0.8770 QA:1.7804
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 7 finished | Loss:0.0789 Q:0.0382 A:0.0407
+Eval - Quality SRCC:0.8941 PLCC:0.9178 | Alignment SRCC:0.8732 PLCC:0.8888 | Q:0.9060 A:0.8810 QA:1.7870
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 8 finished | Loss:0.0756 Q:0.0369 A:0.0387
+Eval - Quality SRCC:0.8954 PLCC:0.9171 | Alignment SRCC:0.8799 PLCC:0.8943 | Q:0.9063 A:0.8871 QA:1.7934
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 9 finished | Loss:0.0728 Q:0.0355 A:0.0372
+Eval - Quality SRCC:0.8943 PLCC:0.9169 | Alignment SRCC:0.8762 PLCC:0.8910 | Q:0.9056 A:0.8836 QA:1.7892
+No improvement for 1/10 epochs
+Epoch 10 finished | Loss:0.0704 Q:0.0346 A:0.0359
+Eval - Quality SRCC:0.8968 PLCC:0.9190 | Alignment SRCC:0.8777 PLCC:0.8913 | Q:0.9079 A:0.8845 QA:1.7924
+No improvement for 2/10 epochs
+Epoch 11 finished | Loss:0.0679 Q:0.0333 A:0.0346
+Eval - Quality SRCC:0.8977 PLCC:0.9207 | Alignment SRCC:0.8806 PLCC:0.8945 | Q:0.9092 A:0.8876 QA:1.7968
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 12 finished | Loss:0.0657 Q:0.0323 A:0.0333
+Eval - Quality SRCC:0.8970 PLCC:0.9188 | Alignment SRCC:0.8804 PLCC:0.8950 | Q:0.9079 A:0.8877 QA:1.7955
+No improvement for 1/10 epochs
+Epoch 13 finished | Loss:0.0644 Q:0.0314 A:0.0329
+Eval - Quality SRCC:0.9005 PLCC:0.9216 | Alignment SRCC:0.8789 PLCC:0.8923 | Q:0.9111 A:0.8856 QA:1.7967
+No improvement for 2/10 epochs
+Epoch 14 finished | Loss:0.0626 Q:0.0306 A:0.0320
+Eval - Quality SRCC:0.8976 PLCC:0.9201 | Alignment SRCC:0.8860 PLCC:0.9012 | Q:0.9088 A:0.8936 QA:1.8025
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 15 finished | Loss:0.0608 Q:0.0299 A:0.0309
+Eval - Quality SRCC:0.8990 PLCC:0.9197 | Alignment SRCC:0.8823 PLCC:0.8964 | Q:0.9093 A:0.8893 QA:1.7987
+No improvement for 1/10 epochs
+Epoch 16 finished | Loss:0.0593 Q:0.0291 A:0.0303
+Eval - Quality SRCC:0.8993 PLCC:0.9209 | Alignment SRCC:0.8837 PLCC:0.8976 | Q:0.9101 A:0.8906 QA:1.8007
+No improvement for 2/10 epochs
+Epoch 17 finished | Loss:0.0576 Q:0.0285 A:0.0292
+Eval - Quality SRCC:0.8984 PLCC:0.9201 | Alignment SRCC:0.8851 PLCC:0.8975 | Q:0.9093 A:0.8913 QA:1.8006
+No improvement for 3/10 epochs
+Epoch 18 finished | Loss:0.0561 Q:0.0275 A:0.0286
+Eval - Quality SRCC:0.8984 PLCC:0.9200 | Alignment SRCC:0.8785 PLCC:0.8943 | Q:0.9092 A:0.8864 QA:1.7956
+No improvement for 4/10 epochs
+Epoch 19 finished | Loss:0.0553 Q:0.0271 A:0.0282
+Eval - Quality SRCC:0.9004 PLCC:0.9215 | Alignment SRCC:0.8828 PLCC:0.8966 | Q:0.9110 A:0.8897 QA:1.8007
+No improvement for 5/10 epochs
+Epoch 20 finished | Loss:0.0537 Q:0.0262 A:0.0275
+Eval - Quality SRCC:0.8991 PLCC:0.9207 | Alignment SRCC:0.8847 PLCC:0.8987 | Q:0.9099 A:0.8917 QA:1.8016
+No improvement for 6/10 epochs
+Epoch 21 finished | Loss:0.0528 Q:0.0257 A:0.0271
+Eval - Quality SRCC:0.8994 PLCC:0.9210 | Alignment SRCC:0.8849 PLCC:0.9002 | Q:0.9102 A:0.8926 QA:1.8027
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 22 finished | Loss:0.0516 Q:0.0252 A:0.0265
+Eval - Quality SRCC:0.8989 PLCC:0.9206 | Alignment SRCC:0.8878 PLCC:0.9026 | Q:0.9098 A:0.8952 QA:1.8050
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 23 finished | Loss:0.0507 Q:0.0246 A:0.0261
+Eval - Quality SRCC:0.9008 PLCC:0.9216 | Alignment SRCC:0.8859 PLCC:0.9004 | Q:0.9112 A:0.8931 QA:1.8044
+No improvement for 1/10 epochs
+Epoch 24 finished | Loss:0.0493 Q:0.0241 A:0.0252
+Eval - Quality SRCC:0.9008 PLCC:0.9207 | Alignment SRCC:0.8851 PLCC:0.8989 | Q:0.9107 A:0.8920 QA:1.8027
+No improvement for 2/10 epochs
+Epoch 25 finished | Loss:0.0487 Q:0.0237 A:0.0250
+Eval - Quality SRCC:0.8969 PLCC:0.9188 | Alignment SRCC:0.8841 PLCC:0.8977 | Q:0.9079 A:0.8909 QA:1.7988
+No improvement for 3/10 epochs
+Epoch 26 finished | Loss:0.0475 Q:0.0231 A:0.0244
+Eval - Quality SRCC:0.8979 PLCC:0.9199 | Alignment SRCC:0.8887 PLCC:0.9030 | Q:0.9089 A:0.8958 QA:1.8047
+No improvement for 4/10 epochs
+Epoch 27 finished | Loss:0.0462 Q:0.0225 A:0.0238
+Eval - Quality SRCC:0.8993 PLCC:0.9208 | Alignment SRCC:0.8860 PLCC:0.9007 | Q:0.9100 A:0.8933 QA:1.8034
+No improvement for 5/10 epochs
+Epoch 28 finished | Loss:0.0454 Q:0.0222 A:0.0232
+Eval - Quality SRCC:0.8969 PLCC:0.9194 | Alignment SRCC:0.8879 PLCC:0.9031 | Q:0.9082 A:0.8955 QA:1.8037
+No improvement for 6/10 epochs
+Epoch 29 finished | Loss:0.0446 Q:0.0220 A:0.0225
+Eval - Quality SRCC:0.8969 PLCC:0.9184 | Alignment SRCC:0.8861 PLCC:0.9002 | Q:0.9076 A:0.8932 QA:1.8008
+No improvement for 7/10 epochs
+Epoch 30 finished | Loss:0.0422 Q:0.0213 A:0.0209
+Eval - Quality SRCC:0.8984 PLCC:0.9198 | Alignment SRCC:0.8853 PLCC:0.9011 | Q:0.9091 A:0.8932 QA:1.8024
+No improvement for 8/10 epochs
+Epoch 31 finished | Loss:0.0412 Q:0.0210 A:0.0202
+Eval - Quality SRCC:0.8985 PLCC:0.9200 | Alignment SRCC:0.8870 PLCC:0.9016 | Q:0.9092 A:0.8943 QA:1.8035
+No improvement for 9/10 epochs
+Epoch 32 finished | Loss:0.0401 Q:0.0204 A:0.0197
+Eval - Quality SRCC:0.8997 PLCC:0.9206 | Alignment SRCC:0.8906 PLCC:0.9055 | Q:0.9101 A:0.8981 QA:1.8082
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_3/best.pth
+Epoch 33 finished | Loss:0.0396 Q:0.0202 A:0.0194
+Eval - Quality SRCC:0.8989 PLCC:0.9200 | Alignment SRCC:0.8880 PLCC:0.9027 | Q:0.9095 A:0.8954 QA:1.8048
+No improvement for 1/10 epochs
+Epoch 34 finished | Loss:0.0389 Q:0.0200 A:0.0189
+Eval - Quality SRCC:0.8995 PLCC:0.9201 | Alignment SRCC:0.8873 PLCC:0.9012 | Q:0.9098 A:0.8942 QA:1.8040
+No improvement for 2/10 epochs
+Epoch 35 finished | Loss:0.0375 Q:0.0193 A:0.0182
+Eval - Quality SRCC:0.8969 PLCC:0.9191 | Alignment SRCC:0.8867 PLCC:0.9013 | Q:0.9080 A:0.8940 QA:1.8020
+No improvement for 3/10 epochs
+Epoch 36 finished | Loss:0.0371 Q:0.0190 A:0.0180
+Eval - Quality SRCC:0.8996 PLCC:0.9205 | Alignment SRCC:0.8899 PLCC:0.9044 | Q:0.9101 A:0.8972 QA:1.8072
+No improvement for 4/10 epochs
+Epoch 37 finished | Loss:0.0364 Q:0.0188 A:0.0176
+Eval - Quality SRCC:0.8986 PLCC:0.9205 | Alignment SRCC:0.8881 PLCC:0.9035 | Q:0.9096 A:0.8958 QA:1.8054
+No improvement for 5/10 epochs
+Epoch 38 finished | Loss:0.0358 Q:0.0184 A:0.0173
+Eval - Quality SRCC:0.9000 PLCC:0.9205 | Alignment SRCC:0.8882 PLCC:0.9027 | Q:0.9103 A:0.8955 QA:1.8057
+No improvement for 6/10 epochs
+Epoch 39 finished | Loss:0.0352 Q:0.0181 A:0.0171
+Eval - Quality SRCC:0.9000 PLCC:0.9207 | Alignment SRCC:0.8873 PLCC:0.9019 | Q:0.9104 A:0.8946 QA:1.8050
+No improvement for 7/10 epochs
+Epoch 40 finished | Loss:0.0343 Q:0.0177 A:0.0166
+Eval - Quality SRCC:0.8995 PLCC:0.9212 | Alignment SRCC:0.8863 PLCC:0.9016 | Q:0.9103 A:0.8939 QA:1.8043
+No improvement for 8/10 epochs
+Epoch 41 finished | Loss:0.0338 Q:0.0174 A:0.0164
+Eval - Quality SRCC:0.8993 PLCC:0.9213 | Alignment SRCC:0.8861 PLCC:0.9016 | Q:0.9103 A:0.8938 QA:1.8041
+No improvement for 9/10 epochs
+Epoch 42 finished | Loss:0.0332 Q:0.0171 A:0.0161
+Eval - Quality SRCC:0.9000 PLCC:0.9214 | Alignment SRCC:0.8881 PLCC:0.9035 | Q:0.9107 A:0.8958 QA:1.8065
+No improvement for 10/10 epochs
+Early stopping at epoch 42 (QA score not improved for 10 epochs)
+Session 3 best epoch:32 | Q:0.9101 A:0.8981 QA:1.8082
+
+============================================================
+Session 4/10
+============================================================
+
+Epoch 0 finished | Loss:0.1434 Q:0.0655 A:0.0778
+Eval - Quality SRCC:0.8590 PLCC:0.8919 | Alignment SRCC:0.8238 PLCC:0.8433 | Q:0.8755 A:0.8336 QA:1.7090
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 1 finished | Loss:0.1146 Q:0.0532 A:0.0615
+Eval - Quality SRCC:0.8791 PLCC:0.9048 | Alignment SRCC:0.8496 PLCC:0.8720 | Q:0.8919 A:0.8608 QA:1.7527
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 2 finished | Loss:0.1048 Q:0.0491 A:0.0556
+Eval - Quality SRCC:0.8869 PLCC:0.9115 | Alignment SRCC:0.8528 PLCC:0.8676 | Q:0.8992 A:0.8602 QA:1.7594
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 3 finished | Loss:0.0977 Q:0.0465 A:0.0512
+Eval - Quality SRCC:0.8874 PLCC:0.9128 | Alignment SRCC:0.8663 PLCC:0.8820 | Q:0.9001 A:0.8741 QA:1.7743
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 4 finished | Loss:0.0914 Q:0.0438 A:0.0476
+Eval - Quality SRCC:0.8955 PLCC:0.9175 | Alignment SRCC:0.8686 PLCC:0.8843 | Q:0.9065 A:0.8764 QA:1.7829
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 5 finished | Loss:0.0864 Q:0.0416 A:0.0448
+Eval - Quality SRCC:0.8956 PLCC:0.9182 | Alignment SRCC:0.8764 PLCC:0.8917 | Q:0.9069 A:0.8840 QA:1.7909
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 6 finished | Loss:0.0834 Q:0.0402 A:0.0431
+Eval - Quality SRCC:0.8959 PLCC:0.9178 | Alignment SRCC:0.8732 PLCC:0.8880 | Q:0.9069 A:0.8806 QA:1.7875
+No improvement for 1/10 epochs
+Epoch 7 finished | Loss:0.0799 Q:0.0388 A:0.0411
+Eval - Quality SRCC:0.8980 PLCC:0.9192 | Alignment SRCC:0.8757 PLCC:0.8918 | Q:0.9086 A:0.8837 QA:1.7923
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 8 finished | Loss:0.0766 Q:0.0373 A:0.0393
+Eval - Quality SRCC:0.9001 PLCC:0.9212 | Alignment SRCC:0.8792 PLCC:0.8942 | Q:0.9107 A:0.8867 QA:1.7973
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 9 finished | Loss:0.0741 Q:0.0362 A:0.0378
+Eval - Quality SRCC:0.9003 PLCC:0.9207 | Alignment SRCC:0.8772 PLCC:0.8900 | Q:0.9105 A:0.8836 QA:1.7941
+No improvement for 1/10 epochs
+Epoch 10 finished | Loss:0.0719 Q:0.0351 A:0.0367
+Eval - Quality SRCC:0.9014 PLCC:0.9229 | Alignment SRCC:0.8771 PLCC:0.8899 | Q:0.9122 A:0.8835 QA:1.7957
+No improvement for 2/10 epochs
+Epoch 11 finished | Loss:0.0679 Q:0.0339 A:0.0340
+Eval - Quality SRCC:0.9005 PLCC:0.9215 | Alignment SRCC:0.8741 PLCC:0.8888 | Q:0.9110 A:0.8815 QA:1.7925
+No improvement for 3/10 epochs
+Epoch 12 finished | Loss:0.0654 Q:0.0331 A:0.0323
+Eval - Quality SRCC:0.8994 PLCC:0.9208 | Alignment SRCC:0.8804 PLCC:0.8951 | Q:0.9101 A:0.8877 QA:1.7979
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 13 finished | Loss:0.0644 Q:0.0329 A:0.0315
+Eval - Quality SRCC:0.8965 PLCC:0.9181 | Alignment SRCC:0.8738 PLCC:0.8886 | Q:0.9073 A:0.8812 QA:1.7886
+No improvement for 1/10 epochs
+Epoch 14 finished | Loss:0.0640 Q:0.0322 A:0.0318
+Eval - Quality SRCC:0.8981 PLCC:0.9202 | Alignment SRCC:0.8791 PLCC:0.8931 | Q:0.9091 A:0.8861 QA:1.7953
+No improvement for 2/10 epochs
+Epoch 15 finished | Loss:0.0617 Q:0.0312 A:0.0305
+Eval - Quality SRCC:0.9002 PLCC:0.9209 | Alignment SRCC:0.8794 PLCC:0.8941 | Q:0.9105 A:0.8868 QA:1.7973
+No improvement for 3/10 epochs
+Epoch 16 finished | Loss:0.0583 Q:0.0301 A:0.0282
+Eval - Quality SRCC:0.9014 PLCC:0.9229 | Alignment SRCC:0.8784 PLCC:0.8936 | Q:0.9122 A:0.8860 QA:1.7981
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 17 finished | Loss:0.0570 Q:0.0294 A:0.0276
+Eval - Quality SRCC:0.8998 PLCC:0.9209 | Alignment SRCC:0.8829 PLCC:0.8983 | Q:0.9103 A:0.8906 QA:1.8009
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 18 finished | Loss:0.0553 Q:0.0286 A:0.0267
+Eval - Quality SRCC:0.9019 PLCC:0.9237 | Alignment SRCC:0.8846 PLCC:0.8984 | Q:0.9128 A:0.8915 QA:1.8043
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 19 finished | Loss:0.0541 Q:0.0280 A:0.0260
+Eval - Quality SRCC:0.9012 PLCC:0.9224 | Alignment SRCC:0.8816 PLCC:0.8958 | Q:0.9118 A:0.8887 QA:1.8005
+No improvement for 1/10 epochs
+Epoch 20 finished | Loss:0.0526 Q:0.0274 A:0.0252
+Eval - Quality SRCC:0.9038 PLCC:0.9241 | Alignment SRCC:0.8871 PLCC:0.9026 | Q:0.9140 A:0.8949 QA:1.8088
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_4/best.pth
+Epoch 21 finished | Loss:0.0517 Q:0.0268 A:0.0249
+Eval - Quality SRCC:0.9030 PLCC:0.9235 | Alignment SRCC:0.8843 PLCC:0.8988 | Q:0.9133 A:0.8915 QA:1.8048
+No improvement for 1/10 epochs
+Epoch 22 finished | Loss:0.0506 Q:0.0261 A:0.0245
+Eval - Quality SRCC:0.9012 PLCC:0.9229 | Alignment SRCC:0.8818 PLCC:0.8958 | Q:0.9121 A:0.8888 QA:1.8009
+No improvement for 2/10 epochs
+Epoch 23 finished | Loss:0.0491 Q:0.0254 A:0.0237
+Eval - Quality SRCC:0.9015 PLCC:0.9237 | Alignment SRCC:0.8854 PLCC:0.9004 | Q:0.9126 A:0.8929 QA:1.8055
+No improvement for 3/10 epochs
+Epoch 24 finished | Loss:0.0479 Q:0.0247 A:0.0232
+Eval - Quality SRCC:0.9018 PLCC:0.9232 | Alignment SRCC:0.8856 PLCC:0.8995 | Q:0.9125 A:0.8925 QA:1.8050
+No improvement for 4/10 epochs
+Epoch 25 finished | Loss:0.0471 Q:0.0245 A:0.0226
+Eval - Quality SRCC:0.9026 PLCC:0.9236 | Alignment SRCC:0.8829 PLCC:0.8973 | Q:0.9131 A:0.8901 QA:1.8032
+No improvement for 5/10 epochs
+Epoch 26 finished | Loss:0.0459 Q:0.0238 A:0.0221
+Eval - Quality SRCC:0.9017 PLCC:0.9231 | Alignment SRCC:0.8857 PLCC:0.9007 | Q:0.9124 A:0.8932 QA:1.8056
+No improvement for 6/10 epochs
+Epoch 27 finished | Loss:0.0448 Q:0.0233 A:0.0215
+Eval - Quality SRCC:0.9017 PLCC:0.9226 | Alignment SRCC:0.8851 PLCC:0.8997 | Q:0.9121 A:0.8924 QA:1.8045
+No improvement for 7/10 epochs
+Epoch 28 finished | Loss:0.0443 Q:0.0230 A:0.0212
+Eval - Quality SRCC:0.9016 PLCC:0.9230 | Alignment SRCC:0.8862 PLCC:0.9014 | Q:0.9123 A:0.8938 QA:1.8061
+No improvement for 8/10 epochs
+Epoch 29 finished | Loss:0.0434 Q:0.0225 A:0.0210
+Eval - Quality SRCC:0.9028 PLCC:0.9234 | Alignment SRCC:0.8839 PLCC:0.8987 | Q:0.9131 A:0.8913 QA:1.8044
+No improvement for 9/10 epochs
+Epoch 30 finished | Loss:0.0423 Q:0.0219 A:0.0204
+Eval - Quality SRCC:0.9032 PLCC:0.9236 | Alignment SRCC:0.8854 PLCC:0.9001 | Q:0.9134 A:0.8927 QA:1.8061
+No improvement for 10/10 epochs
+Early stopping at epoch 30 (QA score not improved for 10 epochs)
+Session 4 best epoch:20 | Q:0.9140 A:0.8949 QA:1.8088
+
+============================================================
+Session 5/10
+============================================================
+
+Epoch 0 finished | Loss:0.1440 Q:0.0666 A:0.0774
+Eval - Quality SRCC:0.8635 PLCC:0.8916 | Alignment SRCC:0.8297 PLCC:0.8482 | Q:0.8776 A:0.8390 QA:1.7165
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 1 finished | Loss:0.1141 Q:0.0532 A:0.0609
+Eval - Quality SRCC:0.8774 PLCC:0.9022 | Alignment SRCC:0.8516 PLCC:0.8657 | Q:0.8898 A:0.8586 QA:1.7484
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 2 finished | Loss:0.1039 Q:0.0489 A:0.0550
+Eval - Quality SRCC:0.8837 PLCC:0.9085 | Alignment SRCC:0.8576 PLCC:0.8730 | Q:0.8961 A:0.8653 QA:1.7614
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 3 finished | Loss:0.0969 Q:0.0460 A:0.0509
+Eval - Quality SRCC:0.8879 PLCC:0.9120 | Alignment SRCC:0.8655 PLCC:0.8815 | Q:0.9000 A:0.8735 QA:1.7734
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 4 finished | Loss:0.0925 Q:0.0441 A:0.0483
+Eval - Quality SRCC:0.8917 PLCC:0.9140 | Alignment SRCC:0.8732 PLCC:0.8857 | Q:0.9028 A:0.8794 QA:1.7823
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 5 finished | Loss:0.0882 Q:0.0425 A:0.0457
+Eval - Quality SRCC:0.8936 PLCC:0.9149 | Alignment SRCC:0.8783 PLCC:0.8908 | Q:0.9043 A:0.8846 QA:1.7889
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 6 finished | Loss:0.0832 Q:0.0403 A:0.0428
+Eval - Quality SRCC:0.8982 PLCC:0.9194 | Alignment SRCC:0.8791 PLCC:0.8930 | Q:0.9088 A:0.8861 QA:1.7949
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 7 finished | Loss:0.0795 Q:0.0386 A:0.0409
+Eval - Quality SRCC:0.8956 PLCC:0.9174 | Alignment SRCC:0.8726 PLCC:0.8858 | Q:0.9065 A:0.8792 QA:1.7857
+No improvement for 1/10 epochs
+Epoch 8 finished | Loss:0.0797 Q:0.0388 A:0.0409
+Eval - Quality SRCC:0.8950 PLCC:0.9163 | Alignment SRCC:0.8725 PLCC:0.8833 | Q:0.9057 A:0.8779 QA:1.7836
+No improvement for 2/10 epochs
+Epoch 9 finished | Loss:0.0770 Q:0.0379 A:0.0391
+Eval - Quality SRCC:0.8923 PLCC:0.9154 | Alignment SRCC:0.8688 PLCC:0.8839 | Q:0.9039 A:0.8764 QA:1.7802
+No improvement for 3/10 epochs
+Epoch 10 finished | Loss:0.0728 Q:0.0363 A:0.0365
+Eval - Quality SRCC:0.8975 PLCC:0.9196 | Alignment SRCC:0.8813 PLCC:0.8946 | Q:0.9086 A:0.8879 QA:1.7965
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 11 finished | Loss:0.0684 Q:0.0348 A:0.0336
+Eval - Quality SRCC:0.8951 PLCC:0.9164 | Alignment SRCC:0.8793 PLCC:0.8925 | Q:0.9058 A:0.8859 QA:1.7917
+No improvement for 1/10 epochs
+Epoch 12 finished | Loss:0.0659 Q:0.0338 A:0.0321
+Eval - Quality SRCC:0.9000 PLCC:0.9211 | Alignment SRCC:0.8821 PLCC:0.8943 | Q:0.9105 A:0.8882 QA:1.7987
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 13 finished | Loss:0.0654 Q:0.0335 A:0.0318
+Eval - Quality SRCC:0.8994 PLCC:0.9208 | Alignment SRCC:0.8828 PLCC:0.8954 | Q:0.9101 A:0.8891 QA:1.7992
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 14 finished | Loss:0.0620 Q:0.0319 A:0.0301
+Eval - Quality SRCC:0.8990 PLCC:0.9206 | Alignment SRCC:0.8821 PLCC:0.8949 | Q:0.9098 A:0.8885 QA:1.7983
+No improvement for 1/10 epochs
+Epoch 15 finished | Loss:0.0604 Q:0.0314 A:0.0290
+Eval - Quality SRCC:0.8950 PLCC:0.9184 | Alignment SRCC:0.8814 PLCC:0.8951 | Q:0.9067 A:0.8883 QA:1.7950
+No improvement for 2/10 epochs
+Epoch 16 finished | Loss:0.0587 Q:0.0303 A:0.0284
+Eval - Quality SRCC:0.8993 PLCC:0.9210 | Alignment SRCC:0.8841 PLCC:0.8970 | Q:0.9101 A:0.8906 QA:1.8007
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 17 finished | Loss:0.0573 Q:0.0298 A:0.0275
+Eval - Quality SRCC:0.9000 PLCC:0.9213 | Alignment SRCC:0.8840 PLCC:0.8964 | Q:0.9106 A:0.8902 QA:1.8009
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 18 finished | Loss:0.0557 Q:0.0289 A:0.0269
+Eval - Quality SRCC:0.9013 PLCC:0.9218 | Alignment SRCC:0.8826 PLCC:0.8951 | Q:0.9116 A:0.8888 QA:1.8004
+No improvement for 1/10 epochs
+Epoch 19 finished | Loss:0.0541 Q:0.0281 A:0.0260
+Eval - Quality SRCC:0.9015 PLCC:0.9226 | Alignment SRCC:0.8860 PLCC:0.8990 | Q:0.9121 A:0.8925 QA:1.8046
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 20 finished | Loss:0.0527 Q:0.0274 A:0.0253
+Eval - Quality SRCC:0.8970 PLCC:0.9194 | Alignment SRCC:0.8829 PLCC:0.8954 | Q:0.9082 A:0.8892 QA:1.7974
+No improvement for 1/10 epochs
+Epoch 21 finished | Loss:0.0514 Q:0.0267 A:0.0248
+Eval - Quality SRCC:0.9006 PLCC:0.9220 | Alignment SRCC:0.8839 PLCC:0.8976 | Q:0.9113 A:0.8908 QA:1.8021
+No improvement for 2/10 epochs
+Epoch 22 finished | Loss:0.0503 Q:0.0259 A:0.0244
+Eval - Quality SRCC:0.8994 PLCC:0.9205 | Alignment SRCC:0.8839 PLCC:0.8963 | Q:0.9100 A:0.8901 QA:1.8000
+No improvement for 3/10 epochs
+Epoch 23 finished | Loss:0.0490 Q:0.0254 A:0.0236
+Eval - Quality SRCC:0.9017 PLCC:0.9226 | Alignment SRCC:0.8835 PLCC:0.8968 | Q:0.9121 A:0.8902 QA:1.8023
+No improvement for 4/10 epochs
+Epoch 24 finished | Loss:0.0478 Q:0.0247 A:0.0231
+Eval - Quality SRCC:0.9008 PLCC:0.9216 | Alignment SRCC:0.8874 PLCC:0.8997 | Q:0.9112 A:0.8936 QA:1.8048
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 25 finished | Loss:0.0469 Q:0.0242 A:0.0227
+Eval - Quality SRCC:0.9013 PLCC:0.9220 | Alignment SRCC:0.8834 PLCC:0.8964 | Q:0.9117 A:0.8899 QA:1.8016
+No improvement for 1/10 epochs
+Epoch 26 finished | Loss:0.0457 Q:0.0236 A:0.0221
+Eval - Quality SRCC:0.9029 PLCC:0.9234 | Alignment SRCC:0.8852 PLCC:0.8976 | Q:0.9132 A:0.8914 QA:1.8045
+No improvement for 2/10 epochs
+Epoch 27 finished | Loss:0.0448 Q:0.0231 A:0.0217
+Eval - Quality SRCC:0.9010 PLCC:0.9219 | Alignment SRCC:0.8852 PLCC:0.8968 | Q:0.9115 A:0.8910 QA:1.8024
+No improvement for 3/10 epochs
+Epoch 28 finished | Loss:0.0440 Q:0.0227 A:0.0213
+Eval - Quality SRCC:0.9022 PLCC:0.9230 | Alignment SRCC:0.8856 PLCC:0.8983 | Q:0.9126 A:0.8920 QA:1.8046
+No improvement for 4/10 epochs
+Epoch 29 finished | Loss:0.0432 Q:0.0224 A:0.0208
+Eval - Quality SRCC:0.9018 PLCC:0.9225 | Alignment SRCC:0.8851 PLCC:0.8976 | Q:0.9121 A:0.8914 QA:1.8035
+No improvement for 5/10 epochs
+Epoch 30 finished | Loss:0.0420 Q:0.0217 A:0.0203
+Eval - Quality SRCC:0.9032 PLCC:0.9239 | Alignment SRCC:0.8868 PLCC:0.8993 | Q:0.9135 A:0.8931 QA:1.8066
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 31 finished | Loss:0.0413 Q:0.0214 A:0.0200
+Eval - Quality SRCC:0.9021 PLCC:0.9234 | Alignment SRCC:0.8863 PLCC:0.8989 | Q:0.9127 A:0.8926 QA:1.8053
+No improvement for 1/10 epochs
+Epoch 32 finished | Loss:0.0404 Q:0.0208 A:0.0196
+Eval - Quality SRCC:0.9012 PLCC:0.9221 | Alignment SRCC:0.8868 PLCC:0.9000 | Q:0.9116 A:0.8934 QA:1.8050
+No improvement for 2/10 epochs
+Epoch 33 finished | Loss:0.0396 Q:0.0204 A:0.0191
+Eval - Quality SRCC:0.9004 PLCC:0.9226 | Alignment SRCC:0.8882 PLCC:0.8999 | Q:0.9115 A:0.8940 QA:1.8055
+No improvement for 3/10 epochs
+Epoch 34 finished | Loss:0.0390 Q:0.0200 A:0.0190
+Eval - Quality SRCC:0.9014 PLCC:0.9229 | Alignment SRCC:0.8875 PLCC:0.9011 | Q:0.9122 A:0.8943 QA:1.8065
+No improvement for 4/10 epochs
+Epoch 35 finished | Loss:0.0384 Q:0.0198 A:0.0186
+Eval - Quality SRCC:0.9023 PLCC:0.9238 | Alignment SRCC:0.8882 PLCC:0.9016 | Q:0.9130 A:0.8949 QA:1.8079
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 36 finished | Loss:0.0377 Q:0.0193 A:0.0184
+Eval - Quality SRCC:0.9026 PLCC:0.9236 | Alignment SRCC:0.8870 PLCC:0.9008 | Q:0.9131 A:0.8939 QA:1.8070
+No improvement for 1/10 epochs
+Epoch 37 finished | Loss:0.0368 Q:0.0189 A:0.0179
+Eval - Quality SRCC:0.9015 PLCC:0.9231 | Alignment SRCC:0.8880 PLCC:0.9022 | Q:0.9123 A:0.8951 QA:1.8074
+No improvement for 2/10 epochs
+Epoch 38 finished | Loss:0.0364 Q:0.0187 A:0.0177
+Eval - Quality SRCC:0.9031 PLCC:0.9238 | Alignment SRCC:0.8873 PLCC:0.9006 | Q:0.9134 A:0.8939 QA:1.8074
+No improvement for 3/10 epochs
+Epoch 39 finished | Loss:0.0360 Q:0.0185 A:0.0174
+Eval - Quality SRCC:0.9045 PLCC:0.9250 | Alignment SRCC:0.8885 PLCC:0.9015 | Q:0.9148 A:0.8950 QA:1.8098
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 40 finished | Loss:0.0350 Q:0.0180 A:0.0170
+Eval - Quality SRCC:0.9033 PLCC:0.9234 | Alignment SRCC:0.8873 PLCC:0.8999 | Q:0.9133 A:0.8936 QA:1.8070
+No improvement for 1/10 epochs
+Epoch 41 finished | Loss:0.0347 Q:0.0179 A:0.0169
+Eval - Quality SRCC:0.9018 PLCC:0.9230 | Alignment SRCC:0.8870 PLCC:0.8998 | Q:0.9124 A:0.8934 QA:1.8058
+No improvement for 2/10 epochs
+Epoch 42 finished | Loss:0.0340 Q:0.0175 A:0.0165
+Eval - Quality SRCC:0.9029 PLCC:0.9240 | Alignment SRCC:0.8872 PLCC:0.9003 | Q:0.9135 A:0.8937 QA:1.8072
+No improvement for 3/10 epochs
+Epoch 43 finished | Loss:0.0336 Q:0.0174 A:0.0163
+Eval - Quality SRCC:0.9037 PLCC:0.9249 | Alignment SRCC:0.8900 PLCC:0.9033 | Q:0.9143 A:0.8967 QA:1.8110
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_5/best.pth
+Epoch 44 finished | Loss:0.0329 Q:0.0169 A:0.0160
+Eval - Quality SRCC:0.9029 PLCC:0.9241 | Alignment SRCC:0.8878 PLCC:0.9017 | Q:0.9135 A:0.8948 QA:1.8083
+No improvement for 1/10 epochs
+Epoch 45 finished | Loss:0.0324 Q:0.0167 A:0.0157
+Eval - Quality SRCC:0.9034 PLCC:0.9241 | Alignment SRCC:0.8886 PLCC:0.9022 | Q:0.9137 A:0.8954 QA:1.8091
+No improvement for 2/10 epochs
+Epoch 46 finished | Loss:0.0320 Q:0.0165 A:0.0154
+Eval - Quality SRCC:0.9022 PLCC:0.9238 | Alignment SRCC:0.8879 PLCC:0.9006 | Q:0.9130 A:0.8943 QA:1.8073
+No improvement for 3/10 epochs
+Epoch 47 finished | Loss:0.0316 Q:0.0164 A:0.0153
+Eval - Quality SRCC:0.9025 PLCC:0.9235 | Alignment SRCC:0.8883 PLCC:0.9014 | Q:0.9130 A:0.8949 QA:1.8079
+No improvement for 4/10 epochs
+Epoch 48 finished | Loss:0.0309 Q:0.0159 A:0.0150
+Eval - Quality SRCC:0.9034 PLCC:0.9240 | Alignment SRCC:0.8876 PLCC:0.9013 | Q:0.9137 A:0.8944 QA:1.8081
+No improvement for 5/10 epochs
+Epoch 49 finished | Loss:0.0307 Q:0.0158 A:0.0148
+Eval - Quality SRCC:0.9047 PLCC:0.9250 | Alignment SRCC:0.8875 PLCC:0.9018 | Q:0.9148 A:0.8947 QA:1.8095
+No improvement for 6/10 epochs
+Epoch 50 finished | Loss:0.0302 Q:0.0155 A:0.0146
+Eval - Quality SRCC:0.9037 PLCC:0.9245 | Alignment SRCC:0.8866 PLCC:0.9002 | Q:0.9141 A:0.8934 QA:1.8075
+No improvement for 7/10 epochs
+Epoch 51 finished | Loss:0.0300 Q:0.0155 A:0.0145
+Eval - Quality SRCC:0.9044 PLCC:0.9248 | Alignment SRCC:0.8885 PLCC:0.9014 | Q:0.9146 A:0.8950 QA:1.8096
+No improvement for 8/10 epochs
+Epoch 52 finished | Loss:0.0295 Q:0.0152 A:0.0143
+Eval - Quality SRCC:0.9040 PLCC:0.9245 | Alignment SRCC:0.8885 PLCC:0.9027 | Q:0.9142 A:0.8956 QA:1.8098
+No improvement for 9/10 epochs
+Epoch 53 finished | Loss:0.0291 Q:0.0150 A:0.0141
+Eval - Quality SRCC:0.9042 PLCC:0.9248 | Alignment SRCC:0.8876 PLCC:0.9008 | Q:0.9145 A:0.8942 QA:1.8087
+No improvement for 10/10 epochs
+Early stopping at epoch 53 (QA score not improved for 10 epochs)
+Session 5 best epoch:43 | Q:0.9143 A:0.8967 QA:1.8110
+
+============================================================
+Session 6/10
+============================================================
+
+Epoch 0 finished | Loss:0.1437 Q:0.0655 A:0.0782
+Eval - Quality SRCC:0.8698 PLCC:0.8968 | Alignment SRCC:0.8325 PLCC:0.8484 | Q:0.8833 A:0.8405 QA:1.7237
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 1 finished | Loss:0.1147 Q:0.0533 A:0.0614
+Eval - Quality SRCC:0.8765 PLCC:0.9020 | Alignment SRCC:0.8382 PLCC:0.8539 | Q:0.8892 A:0.8460 QA:1.7353
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 2 finished | Loss:0.1039 Q:0.0488 A:0.0551
+Eval - Quality SRCC:0.8858 PLCC:0.9088 | Alignment SRCC:0.8553 PLCC:0.8683 | Q:0.8973 A:0.8618 QA:1.7591
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 3 finished | Loss:0.0983 Q:0.0467 A:0.0516
+Eval - Quality SRCC:0.8880 PLCC:0.9111 | Alignment SRCC:0.8559 PLCC:0.8712 | Q:0.8995 A:0.8635 QA:1.7631
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 4 finished | Loss:0.0915 Q:0.0438 A:0.0477
+Eval - Quality SRCC:0.8906 PLCC:0.9122 | Alignment SRCC:0.8605 PLCC:0.8737 | Q:0.9014 A:0.8671 QA:1.7685
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 5 finished | Loss:0.0872 Q:0.0421 A:0.0451
+Eval - Quality SRCC:0.8965 PLCC:0.9182 | Alignment SRCC:0.8683 PLCC:0.8824 | Q:0.9074 A:0.8754 QA:1.7828
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 6 finished | Loss:0.0832 Q:0.0403 A:0.0429
+Eval - Quality SRCC:0.8960 PLCC:0.9168 | Alignment SRCC:0.8651 PLCC:0.8773 | Q:0.9064 A:0.8712 QA:1.7776
+No improvement for 1/10 epochs
+Epoch 7 finished | Loss:0.0799 Q:0.0387 A:0.0413
+Eval - Quality SRCC:0.8985 PLCC:0.9187 | Alignment SRCC:0.8693 PLCC:0.8806 | Q:0.9086 A:0.8750 QA:1.7836
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 8 finished | Loss:0.0768 Q:0.0374 A:0.0394
+Eval - Quality SRCC:0.8974 PLCC:0.9184 | Alignment SRCC:0.8701 PLCC:0.8831 | Q:0.9079 A:0.8766 QA:1.7845
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 9 finished | Loss:0.0745 Q:0.0362 A:0.0383
+Eval - Quality SRCC:0.8988 PLCC:0.9192 | Alignment SRCC:0.8652 PLCC:0.8780 | Q:0.9090 A:0.8716 QA:1.7806
+No improvement for 1/10 epochs
+Epoch 10 finished | Loss:0.0717 Q:0.0352 A:0.0366
+Eval - Quality SRCC:0.9007 PLCC:0.9205 | Alignment SRCC:0.8763 PLCC:0.8886 | Q:0.9106 A:0.8824 QA:1.7930
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 11 finished | Loss:0.0698 Q:0.0342 A:0.0356
+Eval - Quality SRCC:0.8996 PLCC:0.9186 | Alignment SRCC:0.8740 PLCC:0.8882 | Q:0.9091 A:0.8811 QA:1.7902
+No improvement for 1/10 epochs
+Epoch 12 finished | Loss:0.0674 Q:0.0330 A:0.0343
+Eval - Quality SRCC:0.9030 PLCC:0.9221 | Alignment SRCC:0.8749 PLCC:0.8895 | Q:0.9126 A:0.8822 QA:1.7948
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 13 finished | Loss:0.0654 Q:0.0320 A:0.0334
+Eval - Quality SRCC:0.9016 PLCC:0.9209 | Alignment SRCC:0.8723 PLCC:0.8859 | Q:0.9113 A:0.8791 QA:1.7903
+No improvement for 1/10 epochs
+Epoch 14 finished | Loss:0.0641 Q:0.0314 A:0.0327
+Eval - Quality SRCC:0.9007 PLCC:0.9203 | Alignment SRCC:0.8764 PLCC:0.8897 | Q:0.9105 A:0.8831 QA:1.7936
+No improvement for 2/10 epochs
+Epoch 15 finished | Loss:0.0624 Q:0.0305 A:0.0318
+Eval - Quality SRCC:0.9025 PLCC:0.9214 | Alignment SRCC:0.8758 PLCC:0.8870 | Q:0.9119 A:0.8814 QA:1.7934
+No improvement for 3/10 epochs
+Epoch 16 finished | Loss:0.0608 Q:0.0297 A:0.0310
+Eval - Quality SRCC:0.9035 PLCC:0.9232 | Alignment SRCC:0.8778 PLCC:0.8919 | Q:0.9134 A:0.8849 QA:1.7983
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 17 finished | Loss:0.0589 Q:0.0288 A:0.0302
+Eval - Quality SRCC:0.9023 PLCC:0.9211 | Alignment SRCC:0.8749 PLCC:0.8880 | Q:0.9117 A:0.8815 QA:1.7932
+No improvement for 1/10 epochs
+Epoch 18 finished | Loss:0.0579 Q:0.0281 A:0.0297
+Eval - Quality SRCC:0.9015 PLCC:0.9219 | Alignment SRCC:0.8760 PLCC:0.8900 | Q:0.9117 A:0.8830 QA:1.7947
+No improvement for 2/10 epochs
+Epoch 19 finished | Loss:0.0568 Q:0.0277 A:0.0291
+Eval - Quality SRCC:0.9026 PLCC:0.9220 | Alignment SRCC:0.8801 PLCC:0.8928 | Q:0.9123 A:0.8865 QA:1.7988
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 20 finished | Loss:0.0564 Q:0.0276 A:0.0289
+Eval - Quality SRCC:0.8993 PLCC:0.9193 | Alignment SRCC:0.8786 PLCC:0.8914 | Q:0.9093 A:0.8850 QA:1.7943
+No improvement for 1/10 epochs
+Epoch 21 finished | Loss:0.0540 Q:0.0265 A:0.0276
+Eval - Quality SRCC:0.9023 PLCC:0.9216 | Alignment SRCC:0.8773 PLCC:0.8901 | Q:0.9119 A:0.8837 QA:1.7957
+No improvement for 2/10 epochs
+Epoch 22 finished | Loss:0.0533 Q:0.0260 A:0.0272
+Eval - Quality SRCC:0.9031 PLCC:0.9226 | Alignment SRCC:0.8800 PLCC:0.8941 | Q:0.9128 A:0.8870 QA:1.7998
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 23 finished | Loss:0.0509 Q:0.0254 A:0.0255
+Eval - Quality SRCC:0.9011 PLCC:0.9210 | Alignment SRCC:0.8809 PLCC:0.8950 | Q:0.9110 A:0.8879 QA:1.7990
+No improvement for 1/10 epochs
+Epoch 24 finished | Loss:0.0483 Q:0.0245 A:0.0238
+Eval - Quality SRCC:0.9020 PLCC:0.9223 | Alignment SRCC:0.8843 PLCC:0.8980 | Q:0.9121 A:0.8912 QA:1.8033
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 25 finished | Loss:0.0470 Q:0.0240 A:0.0229
+Eval - Quality SRCC:0.9044 PLCC:0.9241 | Alignment SRCC:0.8821 PLCC:0.8977 | Q:0.9142 A:0.8899 QA:1.8042
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 26 finished | Loss:0.0455 Q:0.0234 A:0.0221
+Eval - Quality SRCC:0.9043 PLCC:0.9237 | Alignment SRCC:0.8838 PLCC:0.8975 | Q:0.9140 A:0.8907 QA:1.8046
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 27 finished | Loss:0.0445 Q:0.0229 A:0.0216
+Eval - Quality SRCC:0.9022 PLCC:0.9226 | Alignment SRCC:0.8830 PLCC:0.8967 | Q:0.9124 A:0.8898 QA:1.8023
+No improvement for 1/10 epochs
+Epoch 28 finished | Loss:0.0436 Q:0.0225 A:0.0212
+Eval - Quality SRCC:0.9032 PLCC:0.9239 | Alignment SRCC:0.8828 PLCC:0.8966 | Q:0.9136 A:0.8897 QA:1.8033
+No improvement for 2/10 epochs
+Epoch 29 finished | Loss:0.0430 Q:0.0221 A:0.0209
+Eval - Quality SRCC:0.9039 PLCC:0.9241 | Alignment SRCC:0.8842 PLCC:0.8979 | Q:0.9140 A:0.8911 QA:1.8051
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 30 finished | Loss:0.0420 Q:0.0216 A:0.0204
+Eval - Quality SRCC:0.9028 PLCC:0.9223 | Alignment SRCC:0.8826 PLCC:0.8957 | Q:0.9126 A:0.8891 QA:1.8017
+No improvement for 1/10 epochs
+Epoch 31 finished | Loss:0.0409 Q:0.0210 A:0.0199
+Eval - Quality SRCC:0.9021 PLCC:0.9229 | Alignment SRCC:0.8854 PLCC:0.8981 | Q:0.9125 A:0.8918 QA:1.8043
+No improvement for 2/10 epochs
+Epoch 32 finished | Loss:0.0403 Q:0.0207 A:0.0196
+Eval - Quality SRCC:0.9012 PLCC:0.9225 | Alignment SRCC:0.8819 PLCC:0.8962 | Q:0.9118 A:0.8891 QA:1.8009
+No improvement for 3/10 epochs
+Epoch 33 finished | Loss:0.0395 Q:0.0202 A:0.0193
+Eval - Quality SRCC:0.9041 PLCC:0.9238 | Alignment SRCC:0.8831 PLCC:0.8961 | Q:0.9140 A:0.8896 QA:1.8035
+No improvement for 4/10 epochs
+Epoch 34 finished | Loss:0.0386 Q:0.0198 A:0.0188
+Eval - Quality SRCC:0.9044 PLCC:0.9232 | Alignment SRCC:0.8835 PLCC:0.8968 | Q:0.9138 A:0.8902 QA:1.8039
+No improvement for 5/10 epochs
+Epoch 35 finished | Loss:0.0383 Q:0.0197 A:0.0186
+Eval - Quality SRCC:0.9043 PLCC:0.9238 | Alignment SRCC:0.8813 PLCC:0.8948 | Q:0.9140 A:0.8880 QA:1.8021
+No improvement for 6/10 epochs
+Epoch 36 finished | Loss:0.0376 Q:0.0193 A:0.0183
+Eval - Quality SRCC:0.9022 PLCC:0.9225 | Alignment SRCC:0.8829 PLCC:0.8964 | Q:0.9123 A:0.8896 QA:1.8020
+No improvement for 7/10 epochs
+Epoch 37 finished | Loss:0.0369 Q:0.0189 A:0.0180
+Eval - Quality SRCC:0.9041 PLCC:0.9238 | Alignment SRCC:0.8830 PLCC:0.8963 | Q:0.9140 A:0.8896 QA:1.8036
+No improvement for 8/10 epochs
+Epoch 38 finished | Loss:0.0364 Q:0.0186 A:0.0178
+Eval - Quality SRCC:0.9028 PLCC:0.9225 | Alignment SRCC:0.8833 PLCC:0.8963 | Q:0.9127 A:0.8898 QA:1.8024
+No improvement for 9/10 epochs
+Epoch 39 finished | Loss:0.0354 Q:0.0182 A:0.0172
+Eval - Quality SRCC:0.9045 PLCC:0.9250 | Alignment SRCC:0.8848 PLCC:0.8969 | Q:0.9148 A:0.8908 QA:1.8056
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 40 finished | Loss:0.0349 Q:0.0179 A:0.0170
+Eval - Quality SRCC:0.9047 PLCC:0.9242 | Alignment SRCC:0.8864 PLCC:0.9000 | Q:0.9144 A:0.8932 QA:1.8076
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 41 finished | Loss:0.0342 Q:0.0175 A:0.0167
+Eval - Quality SRCC:0.9055 PLCC:0.9250 | Alignment SRCC:0.8872 PLCC:0.8994 | Q:0.9152 A:0.8933 QA:1.8085
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 42 finished | Loss:0.0340 Q:0.0173 A:0.0166
+Eval - Quality SRCC:0.9053 PLCC:0.9251 | Alignment SRCC:0.8855 PLCC:0.8986 | Q:0.9152 A:0.8920 QA:1.8072
+No improvement for 1/10 epochs
+Epoch 43 finished | Loss:0.0332 Q:0.0170 A:0.0162
+Eval - Quality SRCC:0.9054 PLCC:0.9250 | Alignment SRCC:0.8877 PLCC:0.9007 | Q:0.9152 A:0.8942 QA:1.8094
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 44 finished | Loss:0.0327 Q:0.0168 A:0.0159
+Eval - Quality SRCC:0.9050 PLCC:0.9245 | Alignment SRCC:0.8852 PLCC:0.8978 | Q:0.9147 A:0.8915 QA:1.8062
+No improvement for 1/10 epochs
+Epoch 45 finished | Loss:0.0322 Q:0.0165 A:0.0158
+Eval - Quality SRCC:0.9057 PLCC:0.9251 | Alignment SRCC:0.8846 PLCC:0.8981 | Q:0.9154 A:0.8913 QA:1.8068
+No improvement for 2/10 epochs
+Epoch 46 finished | Loss:0.0316 Q:0.0163 A:0.0153
+Eval - Quality SRCC:0.9058 PLCC:0.9252 | Alignment SRCC:0.8866 PLCC:0.8999 | Q:0.9155 A:0.8933 QA:1.8088
+No improvement for 3/10 epochs
+Epoch 47 finished | Loss:0.0312 Q:0.0160 A:0.0152
+Eval - Quality SRCC:0.9057 PLCC:0.9249 | Alignment SRCC:0.8847 PLCC:0.8986 | Q:0.9153 A:0.8917 QA:1.8070
+No improvement for 4/10 epochs
+Epoch 48 finished | Loss:0.0308 Q:0.0158 A:0.0150
+Eval - Quality SRCC:0.9036 PLCC:0.9241 | Alignment SRCC:0.8874 PLCC:0.9006 | Q:0.9139 A:0.8940 QA:1.8079
+No improvement for 5/10 epochs
+Epoch 49 finished | Loss:0.0302 Q:0.0155 A:0.0147
+Eval - Quality SRCC:0.9064 PLCC:0.9255 | Alignment SRCC:0.8868 PLCC:0.9001 | Q:0.9159 A:0.8934 QA:1.8093
+No improvement for 6/10 epochs
+Epoch 50 finished | Loss:0.0298 Q:0.0153 A:0.0146
+Eval - Quality SRCC:0.9053 PLCC:0.9247 | Alignment SRCC:0.8851 PLCC:0.8983 | Q:0.9150 A:0.8917 QA:1.8067
+No improvement for 7/10 epochs
+Epoch 51 finished | Loss:0.0294 Q:0.0151 A:0.0143
+Eval - Quality SRCC:0.9055 PLCC:0.9253 | Alignment SRCC:0.8858 PLCC:0.8994 | Q:0.9154 A:0.8926 QA:1.8080
+No improvement for 8/10 epochs
+Epoch 52 finished | Loss:0.0291 Q:0.0149 A:0.0142
+Eval - Quality SRCC:0.9070 PLCC:0.9261 | Alignment SRCC:0.8853 PLCC:0.8991 | Q:0.9165 A:0.8922 QA:1.8087
+No improvement for 9/10 epochs
+Epoch 53 finished | Loss:0.0288 Q:0.0148 A:0.0140
+Eval - Quality SRCC:0.9068 PLCC:0.9260 | Alignment SRCC:0.8868 PLCC:0.9004 | Q:0.9164 A:0.8936 QA:1.8100
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 54 finished | Loss:0.0282 Q:0.0145 A:0.0137
+Eval - Quality SRCC:0.9058 PLCC:0.9255 | Alignment SRCC:0.8867 PLCC:0.8999 | Q:0.9157 A:0.8933 QA:1.8090
+No improvement for 1/10 epochs
+Epoch 55 finished | Loss:0.0279 Q:0.0143 A:0.0136
+Eval - Quality SRCC:0.9057 PLCC:0.9254 | Alignment SRCC:0.8866 PLCC:0.8994 | Q:0.9155 A:0.8930 QA:1.8085
+No improvement for 2/10 epochs
+Epoch 56 finished | Loss:0.0276 Q:0.0141 A:0.0135
+Eval - Quality SRCC:0.9071 PLCC:0.9259 | Alignment SRCC:0.8874 PLCC:0.9004 | Q:0.9165 A:0.8939 QA:1.8104
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 57 finished | Loss:0.0274 Q:0.0141 A:0.0133
+Eval - Quality SRCC:0.9059 PLCC:0.9250 | Alignment SRCC:0.8868 PLCC:0.8992 | Q:0.9155 A:0.8930 QA:1.8085
+No improvement for 1/10 epochs
+Epoch 58 finished | Loss:0.0270 Q:0.0138 A:0.0132
+Eval - Quality SRCC:0.9068 PLCC:0.9261 | Alignment SRCC:0.8881 PLCC:0.9005 | Q:0.9165 A:0.8943 QA:1.8108
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 59 finished | Loss:0.0266 Q:0.0136 A:0.0130
+Eval - Quality SRCC:0.9070 PLCC:0.9258 | Alignment SRCC:0.8885 PLCC:0.9016 | Q:0.9164 A:0.8950 QA:1.8115
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 60 finished | Loss:0.0264 Q:0.0136 A:0.0129
+Eval - Quality SRCC:0.9067 PLCC:0.9258 | Alignment SRCC:0.8881 PLCC:0.9013 | Q:0.9162 A:0.8947 QA:1.8109
+No improvement for 1/10 epochs
+Epoch 61 finished | Loss:0.0260 Q:0.0133 A:0.0127
+Eval - Quality SRCC:0.9071 PLCC:0.9264 | Alignment SRCC:0.8880 PLCC:0.9007 | Q:0.9168 A:0.8944 QA:1.8111
+No improvement for 2/10 epochs
+Epoch 62 finished | Loss:0.0254 Q:0.0131 A:0.0124
+Eval - Quality SRCC:0.9068 PLCC:0.9261 | Alignment SRCC:0.8890 PLCC:0.9017 | Q:0.9164 A:0.8953 QA:1.8118
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 63 finished | Loss:0.0255 Q:0.0130 A:0.0124
+Eval - Quality SRCC:0.9068 PLCC:0.9260 | Alignment SRCC:0.8905 PLCC:0.9021 | Q:0.9164 A:0.8963 QA:1.8127
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_6/best.pth
+Epoch 64 finished | Loss:0.0249 Q:0.0128 A:0.0122
+Eval - Quality SRCC:0.9065 PLCC:0.9260 | Alignment SRCC:0.8897 PLCC:0.9021 | Q:0.9162 A:0.8959 QA:1.8121
+No improvement for 1/10 epochs
+Epoch 65 finished | Loss:0.0249 Q:0.0127 A:0.0122
+Eval - Quality SRCC:0.9067 PLCC:0.9259 | Alignment SRCC:0.8881 PLCC:0.9008 | Q:0.9163 A:0.8944 QA:1.8108
+No improvement for 2/10 epochs
+Epoch 66 finished | Loss:0.0246 Q:0.0126 A:0.0120
+Eval - Quality SRCC:0.9073 PLCC:0.9262 | Alignment SRCC:0.8884 PLCC:0.9010 | Q:0.9168 A:0.8947 QA:1.8114
+No improvement for 3/10 epochs
+Epoch 67 finished | Loss:0.0243 Q:0.0124 A:0.0119
+Eval - Quality SRCC:0.9073 PLCC:0.9263 | Alignment SRCC:0.8881 PLCC:0.9011 | Q:0.9168 A:0.8946 QA:1.8114
+No improvement for 4/10 epochs
+Epoch 68 finished | Loss:0.0240 Q:0.0123 A:0.0117
+Eval - Quality SRCC:0.9063 PLCC:0.9257 | Alignment SRCC:0.8886 PLCC:0.9013 | Q:0.9160 A:0.8950 QA:1.8110
+No improvement for 5/10 epochs
+Epoch 69 finished | Loss:0.0238 Q:0.0122 A:0.0116
+Eval - Quality SRCC:0.9073 PLCC:0.9264 | Alignment SRCC:0.8877 PLCC:0.9003 | Q:0.9169 A:0.8940 QA:1.8109
+No improvement for 6/10 epochs
+Epoch 70 finished | Loss:0.0237 Q:0.0122 A:0.0115
+Eval - Quality SRCC:0.9066 PLCC:0.9261 | Alignment SRCC:0.8878 PLCC:0.9003 | Q:0.9164 A:0.8940 QA:1.8104
+No improvement for 7/10 epochs
+Epoch 71 finished | Loss:0.0235 Q:0.0120 A:0.0115
+Eval - Quality SRCC:0.9071 PLCC:0.9265 | Alignment SRCC:0.8881 PLCC:0.9004 | Q:0.9168 A:0.8943 QA:1.8110
+No improvement for 8/10 epochs
+Epoch 72 finished | Loss:0.0232 Q:0.0119 A:0.0113
+Eval - Quality SRCC:0.9070 PLCC:0.9265 | Alignment SRCC:0.8886 PLCC:0.9014 | Q:0.9168 A:0.8950 QA:1.8117
+No improvement for 9/10 epochs
+Epoch 73 finished | Loss:0.0231 Q:0.0118 A:0.0113
+Eval - Quality SRCC:0.9069 PLCC:0.9264 | Alignment SRCC:0.8877 PLCC:0.9005 | Q:0.9167 A:0.8941 QA:1.8108
+No improvement for 10/10 epochs
+Early stopping at epoch 73 (QA score not improved for 10 epochs)
+Session 6 best epoch:63 | Q:0.9164 A:0.8963 QA:1.8127
+
+============================================================
+Session 7/10
+============================================================
+
+Epoch 0 finished | Loss:0.1438 Q:0.0664 A:0.0774
+Eval - Quality SRCC:0.8577 PLCC:0.8887 | Alignment SRCC:0.8366 PLCC:0.8480 | Q:0.8732 A:0.8423 QA:1.7155
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 1 finished | Loss:0.1153 Q:0.0538 A:0.0616
+Eval - Quality SRCC:0.8734 PLCC:0.9012 | Alignment SRCC:0.8547 PLCC:0.8684 | Q:0.8873 A:0.8615 QA:1.7488
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 2 finished | Loss:0.1037 Q:0.0488 A:0.0549
+Eval - Quality SRCC:0.8805 PLCC:0.9083 | Alignment SRCC:0.8627 PLCC:0.8787 | Q:0.8944 A:0.8707 QA:1.7651
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 3 finished | Loss:0.0972 Q:0.0461 A:0.0511
+Eval - Quality SRCC:0.8826 PLCC:0.9095 | Alignment SRCC:0.8624 PLCC:0.8715 | Q:0.8960 A:0.8669 QA:1.7630
+No improvement for 1/10 epochs
+Epoch 4 finished | Loss:0.0923 Q:0.0441 A:0.0482
+Eval - Quality SRCC:0.8901 PLCC:0.9150 | Alignment SRCC:0.8689 PLCC:0.8822 | Q:0.9026 A:0.8755 QA:1.7781
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 5 finished | Loss:0.0870 Q:0.0419 A:0.0451
+Eval - Quality SRCC:0.8860 PLCC:0.9109 | Alignment SRCC:0.8742 PLCC:0.8864 | Q:0.8985 A:0.8803 QA:1.7788
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 6 finished | Loss:0.0836 Q:0.0402 A:0.0433
+Eval - Quality SRCC:0.8938 PLCC:0.9185 | Alignment SRCC:0.8785 PLCC:0.8904 | Q:0.9061 A:0.8845 QA:1.7906
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 7 finished | Loss:0.0796 Q:0.0386 A:0.0410
+Eval - Quality SRCC:0.8940 PLCC:0.9168 | Alignment SRCC:0.8759 PLCC:0.8882 | Q:0.9054 A:0.8820 QA:1.7874
+No improvement for 1/10 epochs
+Epoch 8 finished | Loss:0.0767 Q:0.0373 A:0.0395
+Eval - Quality SRCC:0.8922 PLCC:0.9163 | Alignment SRCC:0.8776 PLCC:0.8865 | Q:0.9042 A:0.8820 QA:1.7863
+No improvement for 2/10 epochs
+Epoch 9 finished | Loss:0.0737 Q:0.0360 A:0.0377
+Eval - Quality SRCC:0.8968 PLCC:0.9192 | Alignment SRCC:0.8805 PLCC:0.8924 | Q:0.9080 A:0.8864 QA:1.7944
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 10 finished | Loss:0.0715 Q:0.0349 A:0.0366
+Eval - Quality SRCC:0.8953 PLCC:0.9194 | Alignment SRCC:0.8813 PLCC:0.8931 | Q:0.9074 A:0.8872 QA:1.7946
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 11 finished | Loss:0.0692 Q:0.0338 A:0.0354
+Eval - Quality SRCC:0.8978 PLCC:0.9209 | Alignment SRCC:0.8818 PLCC:0.8930 | Q:0.9094 A:0.8874 QA:1.7968
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 12 finished | Loss:0.0680 Q:0.0333 A:0.0347
+Eval - Quality SRCC:0.8993 PLCC:0.9220 | Alignment SRCC:0.8809 PLCC:0.8931 | Q:0.9106 A:0.8870 QA:1.7976
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 13 finished | Loss:0.0658 Q:0.0320 A:0.0337
+Eval - Quality SRCC:0.8984 PLCC:0.9210 | Alignment SRCC:0.8836 PLCC:0.8962 | Q:0.9097 A:0.8899 QA:1.7996
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 14 finished | Loss:0.0643 Q:0.0314 A:0.0329
+Eval - Quality SRCC:0.8987 PLCC:0.9211 | Alignment SRCC:0.8832 PLCC:0.8935 | Q:0.9099 A:0.8884 QA:1.7983
+No improvement for 1/10 epochs
+Epoch 15 finished | Loss:0.0631 Q:0.0305 A:0.0325
+Eval - Quality SRCC:0.8996 PLCC:0.9218 | Alignment SRCC:0.8829 PLCC:0.8952 | Q:0.9107 A:0.8891 QA:1.7997
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 16 finished | Loss:0.0610 Q:0.0298 A:0.0311
+Eval - Quality SRCC:0.8997 PLCC:0.9217 | Alignment SRCC:0.8835 PLCC:0.8958 | Q:0.9107 A:0.8896 QA:1.8003
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 17 finished | Loss:0.0601 Q:0.0292 A:0.0308
+Eval - Quality SRCC:0.8992 PLCC:0.9216 | Alignment SRCC:0.8866 PLCC:0.8980 | Q:0.9104 A:0.8923 QA:1.8027
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 18 finished | Loss:0.0582 Q:0.0285 A:0.0297
+Eval - Quality SRCC:0.8962 PLCC:0.9201 | Alignment SRCC:0.8850 PLCC:0.8979 | Q:0.9082 A:0.8915 QA:1.7997
+No improvement for 1/10 epochs
+Epoch 19 finished | Loss:0.0575 Q:0.0279 A:0.0296
+Eval - Quality SRCC:0.8991 PLCC:0.9215 | Alignment SRCC:0.8806 PLCC:0.8910 | Q:0.9103 A:0.8858 QA:1.7961
+No improvement for 2/10 epochs
+Epoch 20 finished | Loss:0.0560 Q:0.0273 A:0.0286
+Eval - Quality SRCC:0.8938 PLCC:0.9176 | Alignment SRCC:0.8821 PLCC:0.8941 | Q:0.9057 A:0.8881 QA:1.7939
+No improvement for 3/10 epochs
+Epoch 21 finished | Loss:0.0544 Q:0.0265 A:0.0280
+Eval - Quality SRCC:0.8998 PLCC:0.9218 | Alignment SRCC:0.8863 PLCC:0.8985 | Q:0.9108 A:0.8924 QA:1.8032
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 22 finished | Loss:0.0540 Q:0.0262 A:0.0278
+Eval - Quality SRCC:0.8982 PLCC:0.9206 | Alignment SRCC:0.8865 PLCC:0.8970 | Q:0.9094 A:0.8917 QA:1.8011
+No improvement for 1/10 epochs
+Epoch 23 finished | Loss:0.0527 Q:0.0257 A:0.0269
+Eval - Quality SRCC:0.8967 PLCC:0.9196 | Alignment SRCC:0.8855 PLCC:0.8972 | Q:0.9082 A:0.8914 QA:1.7996
+No improvement for 2/10 epochs
+Epoch 24 finished | Loss:0.0515 Q:0.0250 A:0.0265
+Eval - Quality SRCC:0.8992 PLCC:0.9221 | Alignment SRCC:0.8883 PLCC:0.8992 | Q:0.9107 A:0.8937 QA:1.8044
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 25 finished | Loss:0.0503 Q:0.0245 A:0.0258
+Eval - Quality SRCC:0.8970 PLCC:0.9195 | Alignment SRCC:0.8882 PLCC:0.8997 | Q:0.9083 A:0.8939 QA:1.8022
+No improvement for 1/10 epochs
+Epoch 26 finished | Loss:0.0498 Q:0.0243 A:0.0255
+Eval - Quality SRCC:0.8954 PLCC:0.9192 | Alignment SRCC:0.8853 PLCC:0.8965 | Q:0.9073 A:0.8909 QA:1.7982
+No improvement for 2/10 epochs
+Epoch 27 finished | Loss:0.0473 Q:0.0236 A:0.0238
+Eval - Quality SRCC:0.8965 PLCC:0.9201 | Alignment SRCC:0.8869 PLCC:0.8979 | Q:0.9083 A:0.8924 QA:1.8007
+No improvement for 3/10 epochs
+Epoch 28 finished | Loss:0.0457 Q:0.0230 A:0.0227
+Eval - Quality SRCC:0.8995 PLCC:0.9218 | Alignment SRCC:0.8888 PLCC:0.8987 | Q:0.9106 A:0.8938 QA:1.8044
+No improvement for 4/10 epochs
+Epoch 29 finished | Loss:0.0442 Q:0.0223 A:0.0219
+Eval - Quality SRCC:0.8982 PLCC:0.9216 | Alignment SRCC:0.8883 PLCC:0.8977 | Q:0.9099 A:0.8930 QA:1.8029
+No improvement for 5/10 epochs
+Epoch 30 finished | Loss:0.0441 Q:0.0225 A:0.0216
+Eval - Quality SRCC:0.8958 PLCC:0.9190 | Alignment SRCC:0.8850 PLCC:0.8969 | Q:0.9074 A:0.8909 QA:1.7983
+No improvement for 6/10 epochs
+Epoch 31 finished | Loss:0.0434 Q:0.0223 A:0.0211
+Eval - Quality SRCC:0.8972 PLCC:0.9209 | Alignment SRCC:0.8894 PLCC:0.9003 | Q:0.9090 A:0.8948 QA:1.8039
+No improvement for 7/10 epochs
+Epoch 32 finished | Loss:0.0413 Q:0.0212 A:0.0201
+Eval - Quality SRCC:0.8985 PLCC:0.9214 | Alignment SRCC:0.8902 PLCC:0.9018 | Q:0.9100 A:0.8960 QA:1.8060
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 33 finished | Loss:0.0411 Q:0.0210 A:0.0201
+Eval - Quality SRCC:0.8998 PLCC:0.9216 | Alignment SRCC:0.8888 PLCC:0.9005 | Q:0.9107 A:0.8947 QA:1.8053
+No improvement for 1/10 epochs
+Epoch 34 finished | Loss:0.0394 Q:0.0201 A:0.0193
+Eval - Quality SRCC:0.8991 PLCC:0.9218 | Alignment SRCC:0.8911 PLCC:0.9029 | Q:0.9104 A:0.8970 QA:1.8075
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 35 finished | Loss:0.0392 Q:0.0201 A:0.0191
+Eval - Quality SRCC:0.8988 PLCC:0.9214 | Alignment SRCC:0.8909 PLCC:0.9037 | Q:0.9101 A:0.8973 QA:1.8074
+No improvement for 1/10 epochs
+Epoch 36 finished | Loss:0.0388 Q:0.0199 A:0.0189
+Eval - Quality SRCC:0.9004 PLCC:0.9229 | Alignment SRCC:0.8898 PLCC:0.9008 | Q:0.9117 A:0.8953 QA:1.8070
+No improvement for 2/10 epochs
+Epoch 37 finished | Loss:0.0381 Q:0.0194 A:0.0187
+Eval - Quality SRCC:0.9012 PLCC:0.9232 | Alignment SRCC:0.8898 PLCC:0.9018 | Q:0.9122 A:0.8958 QA:1.8080
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 38 finished | Loss:0.0373 Q:0.0191 A:0.0183
+Eval - Quality SRCC:0.8986 PLCC:0.9219 | Alignment SRCC:0.8907 PLCC:0.9024 | Q:0.9103 A:0.8966 QA:1.8068
+No improvement for 1/10 epochs
+Epoch 39 finished | Loss:0.0362 Q:0.0185 A:0.0177
+Eval - Quality SRCC:0.8990 PLCC:0.9218 | Alignment SRCC:0.8902 PLCC:0.9023 | Q:0.9104 A:0.8963 QA:1.8066
+No improvement for 2/10 epochs
+Epoch 40 finished | Loss:0.0362 Q:0.0185 A:0.0176
+Eval - Quality SRCC:0.9000 PLCC:0.9218 | Alignment SRCC:0.8898 PLCC:0.9006 | Q:0.9109 A:0.8952 QA:1.8061
+No improvement for 3/10 epochs
+Epoch 41 finished | Loss:0.0353 Q:0.0180 A:0.0173
+Eval - Quality SRCC:0.9011 PLCC:0.9233 | Alignment SRCC:0.8889 PLCC:0.9005 | Q:0.9122 A:0.8947 QA:1.8069
+No improvement for 4/10 epochs
+Epoch 42 finished | Loss:0.0350 Q:0.0180 A:0.0170
+Eval - Quality SRCC:0.8997 PLCC:0.9222 | Alignment SRCC:0.8893 PLCC:0.9008 | Q:0.9110 A:0.8951 QA:1.8060
+No improvement for 5/10 epochs
+Epoch 43 finished | Loss:0.0343 Q:0.0175 A:0.0168
+Eval - Quality SRCC:0.9003 PLCC:0.9228 | Alignment SRCC:0.8910 PLCC:0.9023 | Q:0.9116 A:0.8967 QA:1.8082
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 44 finished | Loss:0.0338 Q:0.0173 A:0.0165
+Eval - Quality SRCC:0.9005 PLCC:0.9229 | Alignment SRCC:0.8917 PLCC:0.9026 | Q:0.9117 A:0.8972 QA:1.8089
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 45 finished | Loss:0.0333 Q:0.0171 A:0.0163
+Eval - Quality SRCC:0.8977 PLCC:0.9212 | Alignment SRCC:0.8928 PLCC:0.9041 | Q:0.9094 A:0.8985 QA:1.8079
+No improvement for 1/10 epochs
+Epoch 46 finished | Loss:0.0329 Q:0.0168 A:0.0161
+Eval - Quality SRCC:0.8997 PLCC:0.9226 | Alignment SRCC:0.8907 PLCC:0.9019 | Q:0.9112 A:0.8963 QA:1.8074
+No improvement for 2/10 epochs
+Epoch 47 finished | Loss:0.0323 Q:0.0166 A:0.0157
+Eval - Quality SRCC:0.9007 PLCC:0.9230 | Alignment SRCC:0.8915 PLCC:0.9029 | Q:0.9118 A:0.8972 QA:1.8090
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 48 finished | Loss:0.0319 Q:0.0163 A:0.0155
+Eval - Quality SRCC:0.9004 PLCC:0.9232 | Alignment SRCC:0.8899 PLCC:0.9006 | Q:0.9118 A:0.8952 QA:1.8070
+No improvement for 1/10 epochs
+Epoch 49 finished | Loss:0.0318 Q:0.0162 A:0.0156
+Eval - Quality SRCC:0.8998 PLCC:0.9230 | Alignment SRCC:0.8914 PLCC:0.9024 | Q:0.9114 A:0.8969 QA:1.8083
+No improvement for 2/10 epochs
+Epoch 50 finished | Loss:0.0311 Q:0.0159 A:0.0152
+Eval - Quality SRCC:0.9003 PLCC:0.9230 | Alignment SRCC:0.8918 PLCC:0.9029 | Q:0.9116 A:0.8973 QA:1.8090
+No improvement for 3/10 epochs
+Epoch 51 finished | Loss:0.0303 Q:0.0155 A:0.0148
+Eval - Quality SRCC:0.8991 PLCC:0.9219 | Alignment SRCC:0.8921 PLCC:0.9034 | Q:0.9105 A:0.8977 QA:1.8082
+No improvement for 4/10 epochs
+Epoch 52 finished | Loss:0.0302 Q:0.0155 A:0.0147
+Eval - Quality SRCC:0.8996 PLCC:0.9224 | Alignment SRCC:0.8911 PLCC:0.9027 | Q:0.9110 A:0.8969 QA:1.8079
+No improvement for 5/10 epochs
+Epoch 53 finished | Loss:0.0298 Q:0.0153 A:0.0145
+Eval - Quality SRCC:0.9006 PLCC:0.9233 | Alignment SRCC:0.8929 PLCC:0.9043 | Q:0.9119 A:0.8986 QA:1.8105
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 54 finished | Loss:0.0293 Q:0.0150 A:0.0142
+Eval - Quality SRCC:0.9006 PLCC:0.9233 | Alignment SRCC:0.8917 PLCC:0.9027 | Q:0.9119 A:0.8972 QA:1.8092
+No improvement for 1/10 epochs
+Epoch 55 finished | Loss:0.0289 Q:0.0148 A:0.0141
+Eval - Quality SRCC:0.9015 PLCC:0.9236 | Alignment SRCC:0.8926 PLCC:0.9031 | Q:0.9126 A:0.8979 QA:1.8104
+No improvement for 2/10 epochs
+Epoch 56 finished | Loss:0.0285 Q:0.0146 A:0.0139
+Eval - Quality SRCC:0.9013 PLCC:0.9240 | Alignment SRCC:0.8926 PLCC:0.9034 | Q:0.9127 A:0.8980 QA:1.8107
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 57 finished | Loss:0.0280 Q:0.0144 A:0.0137
+Eval - Quality SRCC:0.9004 PLCC:0.9234 | Alignment SRCC:0.8920 PLCC:0.9025 | Q:0.9119 A:0.8972 QA:1.8091
+No improvement for 1/10 epochs
+Epoch 58 finished | Loss:0.0278 Q:0.0143 A:0.0136
+Eval - Quality SRCC:0.9011 PLCC:0.9240 | Alignment SRCC:0.8931 PLCC:0.9043 | Q:0.9125 A:0.8987 QA:1.8112
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 59 finished | Loss:0.0275 Q:0.0141 A:0.0134
+Eval - Quality SRCC:0.9006 PLCC:0.9234 | Alignment SRCC:0.8909 PLCC:0.9020 | Q:0.9120 A:0.8965 QA:1.8084
+No improvement for 1/10 epochs
+Epoch 60 finished | Loss:0.0272 Q:0.0140 A:0.0132
+Eval - Quality SRCC:0.9012 PLCC:0.9239 | Alignment SRCC:0.8912 PLCC:0.9018 | Q:0.9126 A:0.8965 QA:1.8091
+No improvement for 2/10 epochs
+Epoch 61 finished | Loss:0.0269 Q:0.0138 A:0.0131
+Eval - Quality SRCC:0.9009 PLCC:0.9233 | Alignment SRCC:0.8927 PLCC:0.9026 | Q:0.9121 A:0.8976 QA:1.8097
+No improvement for 3/10 epochs
+Epoch 62 finished | Loss:0.0264 Q:0.0135 A:0.0130
+Eval - Quality SRCC:0.9019 PLCC:0.9242 | Alignment SRCC:0.8918 PLCC:0.9028 | Q:0.9131 A:0.8973 QA:1.8104
+No improvement for 4/10 epochs
+Epoch 63 finished | Loss:0.0260 Q:0.0133 A:0.0127
+Eval - Quality SRCC:0.9013 PLCC:0.9239 | Alignment SRCC:0.8911 PLCC:0.9023 | Q:0.9126 A:0.8967 QA:1.8093
+No improvement for 5/10 epochs
+Epoch 64 finished | Loss:0.0260 Q:0.0133 A:0.0127
+Eval - Quality SRCC:0.9009 PLCC:0.9235 | Alignment SRCC:0.8918 PLCC:0.9028 | Q:0.9122 A:0.8973 QA:1.8095
+No improvement for 6/10 epochs
+Epoch 65 finished | Loss:0.0256 Q:0.0131 A:0.0125
+Eval - Quality SRCC:0.9020 PLCC:0.9243 | Alignment SRCC:0.8928 PLCC:0.9036 | Q:0.9132 A:0.8982 QA:1.8114
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 66 finished | Loss:0.0255 Q:0.0131 A:0.0124
+Eval - Quality SRCC:0.9014 PLCC:0.9238 | Alignment SRCC:0.8928 PLCC:0.9039 | Q:0.9126 A:0.8983 QA:1.8110
+No improvement for 1/10 epochs
+Epoch 67 finished | Loss:0.0253 Q:0.0129 A:0.0124
+Eval - Quality SRCC:0.9022 PLCC:0.9243 | Alignment SRCC:0.8922 PLCC:0.9033 | Q:0.9132 A:0.8978 QA:1.8110
+No improvement for 2/10 epochs
+Epoch 68 finished | Loss:0.0249 Q:0.0127 A:0.0122
+Eval - Quality SRCC:0.9019 PLCC:0.9243 | Alignment SRCC:0.8931 PLCC:0.9042 | Q:0.9131 A:0.8986 QA:1.8118
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 69 finished | Loss:0.0246 Q:0.0126 A:0.0120
+Eval - Quality SRCC:0.9015 PLCC:0.9240 | Alignment SRCC:0.8929 PLCC:0.9037 | Q:0.9128 A:0.8983 QA:1.8111
+No improvement for 1/10 epochs
+Epoch 70 finished | Loss:0.0244 Q:0.0125 A:0.0119
+Eval - Quality SRCC:0.9010 PLCC:0.9238 | Alignment SRCC:0.8915 PLCC:0.9026 | Q:0.9124 A:0.8971 QA:1.8095
+No improvement for 2/10 epochs
+Epoch 71 finished | Loss:0.0242 Q:0.0124 A:0.0118
+Eval - Quality SRCC:0.9014 PLCC:0.9240 | Alignment SRCC:0.8929 PLCC:0.9041 | Q:0.9127 A:0.8985 QA:1.8112
+No improvement for 3/10 epochs
+Epoch 72 finished | Loss:0.0240 Q:0.0123 A:0.0117
+Eval - Quality SRCC:0.9018 PLCC:0.9243 | Alignment SRCC:0.8930 PLCC:0.9038 | Q:0.9130 A:0.8984 QA:1.8114
+No improvement for 4/10 epochs
+Epoch 73 finished | Loss:0.0239 Q:0.0122 A:0.0117
+Eval - Quality SRCC:0.9019 PLCC:0.9244 | Alignment SRCC:0.8929 PLCC:0.9040 | Q:0.9131 A:0.8985 QA:1.8116
+No improvement for 5/10 epochs
+Epoch 74 finished | Loss:0.0237 Q:0.0120 A:0.0117
+Eval - Quality SRCC:0.9016 PLCC:0.9244 | Alignment SRCC:0.8930 PLCC:0.9039 | Q:0.9130 A:0.8984 QA:1.8114
+No improvement for 6/10 epochs
+Epoch 75 finished | Loss:0.0235 Q:0.0119 A:0.0116
+Eval - Quality SRCC:0.9021 PLCC:0.9245 | Alignment SRCC:0.8931 PLCC:0.9039 | Q:0.9133 A:0.8985 QA:1.8118
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 76 finished | Loss:0.0233 Q:0.0119 A:0.0114
+Eval - Quality SRCC:0.9022 PLCC:0.9245 | Alignment SRCC:0.8937 PLCC:0.9047 | Q:0.9133 A:0.8992 QA:1.8125
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 77 finished | Loss:0.0231 Q:0.0118 A:0.0113
+Eval - Quality SRCC:0.9020 PLCC:0.9244 | Alignment SRCC:0.8938 PLCC:0.9050 | Q:0.9132 A:0.8994 QA:1.8126
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 78 finished | Loss:0.0229 Q:0.0117 A:0.0112
+Eval - Quality SRCC:0.9020 PLCC:0.9246 | Alignment SRCC:0.8939 PLCC:0.9048 | Q:0.9133 A:0.8993 QA:1.8126
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 79 finished | Loss:0.0229 Q:0.0117 A:0.0112
+Eval - Quality SRCC:0.9021 PLCC:0.9246 | Alignment SRCC:0.8932 PLCC:0.9041 | Q:0.9133 A:0.8986 QA:1.8120
+No improvement for 1/10 epochs
+Epoch 80 finished | Loss:0.0227 Q:0.0116 A:0.0111
+Eval - Quality SRCC:0.9020 PLCC:0.9245 | Alignment SRCC:0.8934 PLCC:0.9045 | Q:0.9133 A:0.8990 QA:1.8122
+No improvement for 2/10 epochs
+Epoch 81 finished | Loss:0.0226 Q:0.0115 A:0.0111
+Eval - Quality SRCC:0.9020 PLCC:0.9244 | Alignment SRCC:0.8936 PLCC:0.9045 | Q:0.9132 A:0.8990 QA:1.8122
+No improvement for 3/10 epochs
+Epoch 82 finished | Loss:0.0225 Q:0.0115 A:0.0110
+Eval - Quality SRCC:0.9020 PLCC:0.9245 | Alignment SRCC:0.8938 PLCC:0.9044 | Q:0.9133 A:0.8991 QA:1.8124
+No improvement for 4/10 epochs
+Epoch 83 finished | Loss:0.0223 Q:0.0114 A:0.0110
+Eval - Quality SRCC:0.9022 PLCC:0.9246 | Alignment SRCC:0.8938 PLCC:0.9045 | Q:0.9134 A:0.8992 QA:1.8126
+No improvement for 5/10 epochs
+Epoch 84 finished | Loss:0.0222 Q:0.0114 A:0.0108
+Eval - Quality SRCC:0.9024 PLCC:0.9247 | Alignment SRCC:0.8937 PLCC:0.9043 | Q:0.9135 A:0.8990 QA:1.8125
+No improvement for 6/10 epochs
+Epoch 85 finished | Loss:0.0223 Q:0.0114 A:0.0109
+Eval - Quality SRCC:0.9023 PLCC:0.9247 | Alignment SRCC:0.8936 PLCC:0.9041 | Q:0.9135 A:0.8988 QA:1.8124
+No improvement for 7/10 epochs
+Epoch 86 finished | Loss:0.0221 Q:0.0112 A:0.0108
+Eval - Quality SRCC:0.9026 PLCC:0.9249 | Alignment SRCC:0.8940 PLCC:0.9047 | Q:0.9138 A:0.8993 QA:1.8131
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 87 finished | Loss:0.0219 Q:0.0111 A:0.0108
+Eval - Quality SRCC:0.9024 PLCC:0.9247 | Alignment SRCC:0.8941 PLCC:0.9048 | Q:0.9136 A:0.8994 QA:1.8130
+No improvement for 1/10 epochs
+Epoch 88 finished | Loss:0.0220 Q:0.0113 A:0.0107
+Eval - Quality SRCC:0.9025 PLCC:0.9249 | Alignment SRCC:0.8938 PLCC:0.9046 | Q:0.9137 A:0.8992 QA:1.8129
+No improvement for 2/10 epochs
+Epoch 89 finished | Loss:0.0218 Q:0.0112 A:0.0106
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8939 PLCC:0.9046 | Q:0.9136 A:0.8993 QA:1.8129
+No improvement for 3/10 epochs
+Epoch 90 finished | Loss:0.0219 Q:0.0111 A:0.0108
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8940 PLCC:0.9049 | Q:0.9137 A:0.8995 QA:1.8131
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 91 finished | Loss:0.0219 Q:0.0111 A:0.0108
+Eval - Quality SRCC:0.9025 PLCC:0.9247 | Alignment SRCC:0.8940 PLCC:0.9049 | Q:0.9136 A:0.8995 QA:1.8130
+No improvement for 1/10 epochs
+Epoch 92 finished | Loss:0.0216 Q:0.0110 A:0.0106
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8940 PLCC:0.9048 | Q:0.9137 A:0.8994 QA:1.8131
+No improvement for 2/10 epochs
+Epoch 93 finished | Loss:0.0218 Q:0.0111 A:0.0107
+Eval - Quality SRCC:0.9026 PLCC:0.9249 | Alignment SRCC:0.8940 PLCC:0.9049 | Q:0.9138 A:0.8994 QA:1.8132
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_7/best.pth
+Epoch 94 finished | Loss:0.0217 Q:0.0110 A:0.0107
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8940 PLCC:0.9047 | Q:0.9137 A:0.8994 QA:1.8130
+No improvement for 1/10 epochs
+Epoch 95 finished | Loss:0.0217 Q:0.0110 A:0.0107
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8939 PLCC:0.9048 | Q:0.9136 A:0.8994 QA:1.8130
+No improvement for 2/10 epochs
+Epoch 96 finished | Loss:0.0216 Q:0.0110 A:0.0106
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8940 PLCC:0.9048 | Q:0.9137 A:0.8994 QA:1.8131
+No improvement for 3/10 epochs
+Epoch 97 finished | Loss:0.0217 Q:0.0110 A:0.0107
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8940 PLCC:0.9047 | Q:0.9137 A:0.8994 QA:1.8130
+No improvement for 4/10 epochs
+Epoch 98 finished | Loss:0.0218 Q:0.0111 A:0.0107
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8940 PLCC:0.9047 | Q:0.9137 A:0.8994 QA:1.8130
+No improvement for 5/10 epochs
+Epoch 99 finished | Loss:0.0215 Q:0.0110 A:0.0106
+Eval - Quality SRCC:0.9025 PLCC:0.9248 | Alignment SRCC:0.8940 PLCC:0.9047 | Q:0.9137 A:0.8994 QA:1.8130
+No improvement for 6/10 epochs
+Session 7 best epoch:93 | Q:0.9138 A:0.8994 QA:1.8132
+
+============================================================
+Session 8/10
+============================================================
+
+Epoch 0 finished | Loss:0.1486 Q:0.0681 A:0.0805
+Eval - Quality SRCC:0.8402 PLCC:0.8768 | Alignment SRCC:0.8079 PLCC:0.8235 | Q:0.8585 A:0.8157 QA:1.6741
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 1 finished | Loss:0.1198 Q:0.0554 A:0.0643
+Eval - Quality SRCC:0.8756 PLCC:0.9005 | Alignment SRCC:0.8427 PLCC:0.8576 | Q:0.8880 A:0.8502 QA:1.7382
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 2 finished | Loss:0.1105 Q:0.0513 A:0.0592
+Eval - Quality SRCC:0.8738 PLCC:0.8982 | Alignment SRCC:0.8376 PLCC:0.8540 | Q:0.8860 A:0.8458 QA:1.7318
+No improvement for 1/10 epochs
+Epoch 3 finished | Loss:0.1023 Q:0.0480 A:0.0542
+Eval - Quality SRCC:0.8784 PLCC:0.9048 | Alignment SRCC:0.8503 PLCC:0.8651 | Q:0.8916 A:0.8577 QA:1.7493
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 4 finished | Loss:0.0958 Q:0.0454 A:0.0504
+Eval - Quality SRCC:0.8926 PLCC:0.9151 | Alignment SRCC:0.8686 PLCC:0.8790 | Q:0.9038 A:0.8738 QA:1.7776
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 5 finished | Loss:0.0882 Q:0.0424 A:0.0458
+Eval - Quality SRCC:0.8953 PLCC:0.9173 | Alignment SRCC:0.8732 PLCC:0.8849 | Q:0.9063 A:0.8791 QA:1.7854
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 6 finished | Loss:0.0830 Q:0.0406 A:0.0423
+Eval - Quality SRCC:0.8916 PLCC:0.9148 | Alignment SRCC:0.8685 PLCC:0.8806 | Q:0.9032 A:0.8746 QA:1.7778
+No improvement for 1/10 epochs
+Epoch 7 finished | Loss:0.0789 Q:0.0393 A:0.0397
+Eval - Quality SRCC:0.8955 PLCC:0.9162 | Alignment SRCC:0.8762 PLCC:0.8872 | Q:0.9058 A:0.8817 QA:1.7875
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 8 finished | Loss:0.0751 Q:0.0375 A:0.0377
+Eval - Quality SRCC:0.8980 PLCC:0.9203 | Alignment SRCC:0.8765 PLCC:0.8885 | Q:0.9091 A:0.8825 QA:1.7916
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 9 finished | Loss:0.0726 Q:0.0366 A:0.0359
+Eval - Quality SRCC:0.8938 PLCC:0.9177 | Alignment SRCC:0.8788 PLCC:0.8895 | Q:0.9058 A:0.8842 QA:1.7899
+No improvement for 1/10 epochs
+Epoch 10 finished | Loss:0.0710 Q:0.0356 A:0.0353
+Eval - Quality SRCC:0.8936 PLCC:0.9155 | Alignment SRCC:0.8693 PLCC:0.8816 | Q:0.9046 A:0.8755 QA:1.7800
+No improvement for 2/10 epochs
+Epoch 11 finished | Loss:0.0677 Q:0.0342 A:0.0335
+Eval - Quality SRCC:0.8986 PLCC:0.9209 | Alignment SRCC:0.8834 PLCC:0.8944 | Q:0.9098 A:0.8889 QA:1.7987
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 12 finished | Loss:0.0643 Q:0.0327 A:0.0315
+Eval - Quality SRCC:0.9016 PLCC:0.9231 | Alignment SRCC:0.8840 PLCC:0.8955 | Q:0.9124 A:0.8897 QA:1.8021
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 13 finished | Loss:0.0628 Q:0.0320 A:0.0308
+Eval - Quality SRCC:0.9016 PLCC:0.9224 | Alignment SRCC:0.8823 PLCC:0.8933 | Q:0.9120 A:0.8878 QA:1.7998
+No improvement for 1/10 epochs
+Epoch 14 finished | Loss:0.0607 Q:0.0310 A:0.0297
+Eval - Quality SRCC:0.9006 PLCC:0.9221 | Alignment SRCC:0.8781 PLCC:0.8902 | Q:0.9113 A:0.8842 QA:1.7955
+No improvement for 2/10 epochs
+Epoch 15 finished | Loss:0.0591 Q:0.0302 A:0.0290
+Eval - Quality SRCC:0.8997 PLCC:0.9205 | Alignment SRCC:0.8855 PLCC:0.8956 | Q:0.9101 A:0.8905 QA:1.8006
+No improvement for 3/10 epochs
+Epoch 16 finished | Loss:0.0571 Q:0.0291 A:0.0280
+Eval - Quality SRCC:0.9020 PLCC:0.9235 | Alignment SRCC:0.8862 PLCC:0.8971 | Q:0.9128 A:0.8917 QA:1.8044
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 17 finished | Loss:0.0556 Q:0.0285 A:0.0271
+Eval - Quality SRCC:0.9017 PLCC:0.9227 | Alignment SRCC:0.8861 PLCC:0.8974 | Q:0.9122 A:0.8917 QA:1.8039
+No improvement for 1/10 epochs
+Epoch 18 finished | Loss:0.0539 Q:0.0276 A:0.0262
+Eval - Quality SRCC:0.9016 PLCC:0.9237 | Alignment SRCC:0.8843 PLCC:0.8960 | Q:0.9126 A:0.8902 QA:1.8028
+No improvement for 2/10 epochs
+Epoch 19 finished | Loss:0.0521 Q:0.0267 A:0.0254
+Eval - Quality SRCC:0.8996 PLCC:0.9228 | Alignment SRCC:0.8886 PLCC:0.8995 | Q:0.9112 A:0.8940 QA:1.8052
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 20 finished | Loss:0.0513 Q:0.0263 A:0.0250
+Eval - Quality SRCC:0.9012 PLCC:0.9234 | Alignment SRCC:0.8866 PLCC:0.8976 | Q:0.9123 A:0.8921 QA:1.8044
+No improvement for 1/10 epochs
+Epoch 21 finished | Loss:0.0497 Q:0.0253 A:0.0244
+Eval - Quality SRCC:0.9030 PLCC:0.9240 | Alignment SRCC:0.8877 PLCC:0.8998 | Q:0.9135 A:0.8938 QA:1.8073
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 22 finished | Loss:0.0485 Q:0.0249 A:0.0237
+Eval - Quality SRCC:0.9029 PLCC:0.9237 | Alignment SRCC:0.8877 PLCC:0.8987 | Q:0.9133 A:0.8932 QA:1.8065
+No improvement for 1/10 epochs
+Epoch 23 finished | Loss:0.0474 Q:0.0241 A:0.0233
+Eval - Quality SRCC:0.9005 PLCC:0.9229 | Alignment SRCC:0.8877 PLCC:0.8997 | Q:0.9117 A:0.8937 QA:1.8054
+No improvement for 2/10 epochs
+Epoch 24 finished | Loss:0.0462 Q:0.0235 A:0.0227
+Eval - Quality SRCC:0.9049 PLCC:0.9262 | Alignment SRCC:0.8879 PLCC:0.9001 | Q:0.9155 A:0.8940 QA:1.8095
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 25 finished | Loss:0.0455 Q:0.0231 A:0.0224
+Eval - Quality SRCC:0.9036 PLCC:0.9251 | Alignment SRCC:0.8874 PLCC:0.8978 | Q:0.9143 A:0.8926 QA:1.8069
+No improvement for 1/10 epochs
+Epoch 26 finished | Loss:0.0441 Q:0.0224 A:0.0217
+Eval - Quality SRCC:0.9022 PLCC:0.9241 | Alignment SRCC:0.8880 PLCC:0.8987 | Q:0.9132 A:0.8933 QA:1.8065
+No improvement for 2/10 epochs
+Epoch 27 finished | Loss:0.0433 Q:0.0220 A:0.0213
+Eval - Quality SRCC:0.9020 PLCC:0.9242 | Alignment SRCC:0.8870 PLCC:0.8996 | Q:0.9131 A:0.8933 QA:1.8064
+No improvement for 3/10 epochs
+Epoch 28 finished | Loss:0.0425 Q:0.0216 A:0.0210
+Eval - Quality SRCC:0.9015 PLCC:0.9231 | Alignment SRCC:0.8889 PLCC:0.8999 | Q:0.9123 A:0.8944 QA:1.8067
+No improvement for 4/10 epochs
+Epoch 29 finished | Loss:0.0415 Q:0.0210 A:0.0205
+Eval - Quality SRCC:0.9023 PLCC:0.9241 | Alignment SRCC:0.8851 PLCC:0.8969 | Q:0.9132 A:0.8910 QA:1.8042
+No improvement for 5/10 epochs
+Epoch 30 finished | Loss:0.0407 Q:0.0206 A:0.0202
+Eval - Quality SRCC:0.9049 PLCC:0.9260 | Alignment SRCC:0.8898 PLCC:0.9003 | Q:0.9155 A:0.8950 QA:1.8105
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 31 finished | Loss:0.0399 Q:0.0201 A:0.0198
+Eval - Quality SRCC:0.9021 PLCC:0.9245 | Alignment SRCC:0.8900 PLCC:0.9027 | Q:0.9133 A:0.8963 QA:1.8097
+No improvement for 1/10 epochs
+Epoch 32 finished | Loss:0.0390 Q:0.0197 A:0.0193
+Eval - Quality SRCC:0.9021 PLCC:0.9235 | Alignment SRCC:0.8899 PLCC:0.9007 | Q:0.9128 A:0.8953 QA:1.8081
+No improvement for 2/10 epochs
+Epoch 33 finished | Loss:0.0381 Q:0.0193 A:0.0188
+Eval - Quality SRCC:0.9008 PLCC:0.9228 | Alignment SRCC:0.8896 PLCC:0.9020 | Q:0.9118 A:0.8958 QA:1.8076
+No improvement for 3/10 epochs
+Epoch 34 finished | Loss:0.0376 Q:0.0189 A:0.0187
+Eval - Quality SRCC:0.9018 PLCC:0.9246 | Alignment SRCC:0.8905 PLCC:0.9013 | Q:0.9132 A:0.8959 QA:1.8091
+No improvement for 4/10 epochs
+Epoch 35 finished | Loss:0.0368 Q:0.0185 A:0.0183
+Eval - Quality SRCC:0.9022 PLCC:0.9240 | Alignment SRCC:0.8903 PLCC:0.9005 | Q:0.9131 A:0.8954 QA:1.8085
+No improvement for 5/10 epochs
+Epoch 36 finished | Loss:0.0366 Q:0.0183 A:0.0182
+Eval - Quality SRCC:0.9016 PLCC:0.9237 | Alignment SRCC:0.8897 PLCC:0.9003 | Q:0.9127 A:0.8950 QA:1.8077
+No improvement for 6/10 epochs
+Epoch 37 finished | Loss:0.0358 Q:0.0180 A:0.0178
+Eval - Quality SRCC:0.9022 PLCC:0.9244 | Alignment SRCC:0.8889 PLCC:0.9004 | Q:0.9133 A:0.8946 QA:1.8079
+No improvement for 7/10 epochs
+Epoch 38 finished | Loss:0.0352 Q:0.0176 A:0.0176
+Eval - Quality SRCC:0.9031 PLCC:0.9249 | Alignment SRCC:0.8912 PLCC:0.9032 | Q:0.9140 A:0.8972 QA:1.8112
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 39 finished | Loss:0.0345 Q:0.0173 A:0.0172
+Eval - Quality SRCC:0.9033 PLCC:0.9251 | Alignment SRCC:0.8915 PLCC:0.9031 | Q:0.9142 A:0.8973 QA:1.8115
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 40 finished | Loss:0.0339 Q:0.0170 A:0.0169
+Eval - Quality SRCC:0.9029 PLCC:0.9249 | Alignment SRCC:0.8902 PLCC:0.9020 | Q:0.9139 A:0.8961 QA:1.8100
+No improvement for 1/10 epochs
+Epoch 41 finished | Loss:0.0333 Q:0.0167 A:0.0166
+Eval - Quality SRCC:0.9032 PLCC:0.9248 | Alignment SRCC:0.8901 PLCC:0.9009 | Q:0.9140 A:0.8955 QA:1.8096
+No improvement for 2/10 epochs
+Epoch 42 finished | Loss:0.0330 Q:0.0166 A:0.0164
+Eval - Quality SRCC:0.9042 PLCC:0.9256 | Alignment SRCC:0.8905 PLCC:0.9020 | Q:0.9149 A:0.8962 QA:1.8111
+No improvement for 3/10 epochs
+Epoch 43 finished | Loss:0.0325 Q:0.0163 A:0.0162
+Eval - Quality SRCC:0.9041 PLCC:0.9255 | Alignment SRCC:0.8906 PLCC:0.9025 | Q:0.9148 A:0.8965 QA:1.8114
+No improvement for 4/10 epochs
+Epoch 44 finished | Loss:0.0318 Q:0.0159 A:0.0158
+Eval - Quality SRCC:0.9032 PLCC:0.9250 | Alignment SRCC:0.8897 PLCC:0.9015 | Q:0.9141 A:0.8956 QA:1.8097
+No improvement for 5/10 epochs
+Epoch 45 finished | Loss:0.0313 Q:0.0157 A:0.0156
+Eval - Quality SRCC:0.9046 PLCC:0.9257 | Alignment SRCC:0.8919 PLCC:0.9034 | Q:0.9151 A:0.8976 QA:1.8128
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 46 finished | Loss:0.0309 Q:0.0154 A:0.0155
+Eval - Quality SRCC:0.9054 PLCC:0.9268 | Alignment SRCC:0.8918 PLCC:0.9025 | Q:0.9161 A:0.8972 QA:1.8133
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 47 finished | Loss:0.0304 Q:0.0152 A:0.0152
+Eval - Quality SRCC:0.9043 PLCC:0.9250 | Alignment SRCC:0.8905 PLCC:0.9016 | Q:0.9146 A:0.8961 QA:1.8107
+No improvement for 1/10 epochs
+Epoch 48 finished | Loss:0.0298 Q:0.0148 A:0.0150
+Eval - Quality SRCC:0.9055 PLCC:0.9263 | Alignment SRCC:0.8917 PLCC:0.9031 | Q:0.9159 A:0.8974 QA:1.8133
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 49 finished | Loss:0.0294 Q:0.0147 A:0.0147
+Eval - Quality SRCC:0.9056 PLCC:0.9266 | Alignment SRCC:0.8920 PLCC:0.9027 | Q:0.9161 A:0.8973 QA:1.8134
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 50 finished | Loss:0.0290 Q:0.0145 A:0.0146
+Eval - Quality SRCC:0.9049 PLCC:0.9257 | Alignment SRCC:0.8919 PLCC:0.9031 | Q:0.9153 A:0.8975 QA:1.8129
+No improvement for 1/10 epochs
+Epoch 51 finished | Loss:0.0286 Q:0.0142 A:0.0144
+Eval - Quality SRCC:0.9035 PLCC:0.9250 | Alignment SRCC:0.8916 PLCC:0.9023 | Q:0.9142 A:0.8970 QA:1.8112
+No improvement for 2/10 epochs
+Epoch 52 finished | Loss:0.0284 Q:0.0142 A:0.0142
+Eval - Quality SRCC:0.9048 PLCC:0.9261 | Alignment SRCC:0.8919 PLCC:0.9027 | Q:0.9155 A:0.8973 QA:1.8128
+No improvement for 3/10 epochs
+Epoch 53 finished | Loss:0.0278 Q:0.0139 A:0.0139
+Eval - Quality SRCC:0.9039 PLCC:0.9255 | Alignment SRCC:0.8919 PLCC:0.9039 | Q:0.9147 A:0.8979 QA:1.8126
+No improvement for 4/10 epochs
+Epoch 54 finished | Loss:0.0275 Q:0.0137 A:0.0137
+Eval - Quality SRCC:0.9043 PLCC:0.9258 | Alignment SRCC:0.8937 PLCC:0.9046 | Q:0.9150 A:0.8991 QA:1.8142
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 55 finished | Loss:0.0273 Q:0.0136 A:0.0136
+Eval - Quality SRCC:0.9043 PLCC:0.9262 | Alignment SRCC:0.8911 PLCC:0.9011 | Q:0.9152 A:0.8961 QA:1.8113
+No improvement for 1/10 epochs
+Epoch 56 finished | Loss:0.0268 Q:0.0134 A:0.0134
+Eval - Quality SRCC:0.9050 PLCC:0.9263 | Alignment SRCC:0.8926 PLCC:0.9040 | Q:0.9157 A:0.8983 QA:1.8140
+No improvement for 2/10 epochs
+Epoch 57 finished | Loss:0.0266 Q:0.0132 A:0.0133
+Eval - Quality SRCC:0.9052 PLCC:0.9263 | Alignment SRCC:0.8926 PLCC:0.9030 | Q:0.9157 A:0.8978 QA:1.8135
+No improvement for 3/10 epochs
+Epoch 58 finished | Loss:0.0261 Q:0.0130 A:0.0131
+Eval - Quality SRCC:0.9061 PLCC:0.9268 | Alignment SRCC:0.8920 PLCC:0.9034 | Q:0.9164 A:0.8977 QA:1.8141
+No improvement for 4/10 epochs
+Epoch 59 finished | Loss:0.0257 Q:0.0127 A:0.0130
+Eval - Quality SRCC:0.9062 PLCC:0.9268 | Alignment SRCC:0.8925 PLCC:0.9045 | Q:0.9165 A:0.8985 QA:1.8150
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 60 finished | Loss:0.0255 Q:0.0126 A:0.0129
+Eval - Quality SRCC:0.9046 PLCC:0.9261 | Alignment SRCC:0.8926 PLCC:0.9045 | Q:0.9153 A:0.8986 QA:1.8139
+No improvement for 1/10 epochs
+Epoch 61 finished | Loss:0.0251 Q:0.0124 A:0.0126
+Eval - Quality SRCC:0.9048 PLCC:0.9261 | Alignment SRCC:0.8916 PLCC:0.9026 | Q:0.9155 A:0.8971 QA:1.8126
+No improvement for 2/10 epochs
+Epoch 62 finished | Loss:0.0250 Q:0.0125 A:0.0125
+Eval - Quality SRCC:0.9047 PLCC:0.9259 | Alignment SRCC:0.8923 PLCC:0.9036 | Q:0.9153 A:0.8980 QA:1.8133
+No improvement for 3/10 epochs
+Epoch 63 finished | Loss:0.0247 Q:0.0122 A:0.0125
+Eval - Quality SRCC:0.9054 PLCC:0.9264 | Alignment SRCC:0.8924 PLCC:0.9038 | Q:0.9159 A:0.8981 QA:1.8140
+No improvement for 4/10 epochs
+Epoch 64 finished | Loss:0.0244 Q:0.0121 A:0.0123
+Eval - Quality SRCC:0.9056 PLCC:0.9267 | Alignment SRCC:0.8934 PLCC:0.9048 | Q:0.9162 A:0.8991 QA:1.8153
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 65 finished | Loss:0.0241 Q:0.0120 A:0.0122
+Eval - Quality SRCC:0.9055 PLCC:0.9266 | Alignment SRCC:0.8943 PLCC:0.9060 | Q:0.9161 A:0.9002 QA:1.8162
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 66 finished | Loss:0.0238 Q:0.0118 A:0.0120
+Eval - Quality SRCC:0.9058 PLCC:0.9266 | Alignment SRCC:0.8937 PLCC:0.9051 | Q:0.9162 A:0.8994 QA:1.8156
+No improvement for 1/10 epochs
+Epoch 67 finished | Loss:0.0236 Q:0.0117 A:0.0119
+Eval - Quality SRCC:0.9054 PLCC:0.9266 | Alignment SRCC:0.8949 PLCC:0.9057 | Q:0.9160 A:0.9003 QA:1.8163
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 68 finished | Loss:0.0233 Q:0.0116 A:0.0117
+Eval - Quality SRCC:0.9056 PLCC:0.9268 | Alignment SRCC:0.8946 PLCC:0.9056 | Q:0.9162 A:0.9001 QA:1.8163
+No improvement for 1/10 epochs
+Epoch 69 finished | Loss:0.0231 Q:0.0114 A:0.0117
+Eval - Quality SRCC:0.9057 PLCC:0.9268 | Alignment SRCC:0.8940 PLCC:0.9050 | Q:0.9162 A:0.8995 QA:1.8157
+No improvement for 2/10 epochs
+Epoch 70 finished | Loss:0.0229 Q:0.0113 A:0.0116
+Eval - Quality SRCC:0.9063 PLCC:0.9272 | Alignment SRCC:0.8947 PLCC:0.9058 | Q:0.9168 A:0.9003 QA:1.8171
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_8/best.pth
+Epoch 71 finished | Loss:0.0227 Q:0.0112 A:0.0115
+Eval - Quality SRCC:0.9061 PLCC:0.9271 | Alignment SRCC:0.8941 PLCC:0.9050 | Q:0.9166 A:0.8996 QA:1.8161
+No improvement for 1/10 epochs
+Epoch 72 finished | Loss:0.0226 Q:0.0111 A:0.0115
+Eval - Quality SRCC:0.9064 PLCC:0.9272 | Alignment SRCC:0.8941 PLCC:0.9052 | Q:0.9168 A:0.8996 QA:1.8164
+No improvement for 2/10 epochs
+Epoch 73 finished | Loss:0.0223 Q:0.0110 A:0.0113
+Eval - Quality SRCC:0.9058 PLCC:0.9271 | Alignment SRCC:0.8937 PLCC:0.9047 | Q:0.9165 A:0.8992 QA:1.8156
+No improvement for 3/10 epochs
+Epoch 74 finished | Loss:0.0221 Q:0.0109 A:0.0112
+Eval - Quality SRCC:0.9057 PLCC:0.9268 | Alignment SRCC:0.8936 PLCC:0.9050 | Q:0.9163 A:0.8993 QA:1.8156
+No improvement for 4/10 epochs
+Epoch 75 finished | Loss:0.0220 Q:0.0108 A:0.0112
+Eval - Quality SRCC:0.9061 PLCC:0.9271 | Alignment SRCC:0.8939 PLCC:0.9049 | Q:0.9166 A:0.8994 QA:1.8160
+No improvement for 5/10 epochs
+Epoch 76 finished | Loss:0.0218 Q:0.0108 A:0.0110
+Eval - Quality SRCC:0.9064 PLCC:0.9273 | Alignment SRCC:0.8943 PLCC:0.9053 | Q:0.9168 A:0.8998 QA:1.8166
+No improvement for 6/10 epochs
+Epoch 77 finished | Loss:0.0217 Q:0.0107 A:0.0110
+Eval - Quality SRCC:0.9060 PLCC:0.9271 | Alignment SRCC:0.8939 PLCC:0.9054 | Q:0.9165 A:0.8996 QA:1.8162
+No improvement for 7/10 epochs
+Epoch 78 finished | Loss:0.0215 Q:0.0106 A:0.0109
+Eval - Quality SRCC:0.9058 PLCC:0.9268 | Alignment SRCC:0.8940 PLCC:0.9052 | Q:0.9163 A:0.8996 QA:1.8158
+No improvement for 8/10 epochs
+Epoch 79 finished | Loss:0.0214 Q:0.0105 A:0.0109
+Eval - Quality SRCC:0.9061 PLCC:0.9273 | Alignment SRCC:0.8942 PLCC:0.9052 | Q:0.9167 A:0.8997 QA:1.8163
+No improvement for 9/10 epochs
+Epoch 80 finished | Loss:0.0212 Q:0.0105 A:0.0108
+Eval - Quality SRCC:0.9064 PLCC:0.9274 | Alignment SRCC:0.8939 PLCC:0.9050 | Q:0.9169 A:0.8995 QA:1.8164
+No improvement for 10/10 epochs
+Early stopping at epoch 80 (QA score not improved for 10 epochs)
+Session 8 best epoch:70 | Q:0.9168 A:0.9003 QA:1.8171
+
+============================================================
+Session 9/10
+============================================================
+
+Epoch 0 finished | Loss:0.1416 Q:0.0639 A:0.0777
+Eval - Quality SRCC:0.8583 PLCC:0.8889 | Alignment SRCC:0.8274 PLCC:0.8418 | Q:0.8736 A:0.8346 QA:1.7082
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 1 finished | Loss:0.1131 Q:0.0519 A:0.0612
+Eval - Quality SRCC:0.8802 PLCC:0.9050 | Alignment SRCC:0.8497 PLCC:0.8676 | Q:0.8926 A:0.8587 QA:1.7513
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 2 finished | Loss:0.1025 Q:0.0480 A:0.0545
+Eval - Quality SRCC:0.8840 PLCC:0.9055 | Alignment SRCC:0.8592 PLCC:0.8731 | Q:0.8948 A:0.8662 QA:1.7610
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 3 finished | Loss:0.0958 Q:0.0452 A:0.0507
+Eval - Quality SRCC:0.8873 PLCC:0.9111 | Alignment SRCC:0.8694 PLCC:0.8837 | Q:0.8992 A:0.8765 QA:1.7758
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 4 finished | Loss:0.0901 Q:0.0426 A:0.0474
+Eval - Quality SRCC:0.8901 PLCC:0.9134 | Alignment SRCC:0.8688 PLCC:0.8831 | Q:0.9018 A:0.8760 QA:1.7777
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 5 finished | Loss:0.0856 Q:0.0409 A:0.0447
+Eval - Quality SRCC:0.8949 PLCC:0.9170 | Alignment SRCC:0.8786 PLCC:0.8903 | Q:0.9060 A:0.8844 QA:1.7904
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 6 finished | Loss:0.0812 Q:0.0391 A:0.0420
+Eval - Quality SRCC:0.8961 PLCC:0.9181 | Alignment SRCC:0.8806 PLCC:0.8942 | Q:0.9071 A:0.8874 QA:1.7945
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 7 finished | Loss:0.0785 Q:0.0378 A:0.0407
+Eval - Quality SRCC:0.8973 PLCC:0.9179 | Alignment SRCC:0.8804 PLCC:0.8934 | Q:0.9076 A:0.8869 QA:1.7945
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 8 finished | Loss:0.0756 Q:0.0365 A:0.0391
+Eval - Quality SRCC:0.8970 PLCC:0.9177 | Alignment SRCC:0.8797 PLCC:0.8934 | Q:0.9074 A:0.8865 QA:1.7939
+No improvement for 1/10 epochs
+Epoch 9 finished | Loss:0.0723 Q:0.0352 A:0.0371
+Eval - Quality SRCC:0.8963 PLCC:0.9185 | Alignment SRCC:0.8849 PLCC:0.8981 | Q:0.9074 A:0.8915 QA:1.7989
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 10 finished | Loss:0.0712 Q:0.0343 A:0.0369
+Eval - Quality SRCC:0.8977 PLCC:0.9181 | Alignment SRCC:0.8875 PLCC:0.8999 | Q:0.9079 A:0.8937 QA:1.8016
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 11 finished | Loss:0.0685 Q:0.0332 A:0.0353
+Eval - Quality SRCC:0.8996 PLCC:0.9209 | Alignment SRCC:0.8843 PLCC:0.8975 | Q:0.9102 A:0.8909 QA:1.8012
+No improvement for 1/10 epochs
+Epoch 12 finished | Loss:0.0663 Q:0.0322 A:0.0341
+Eval - Quality SRCC:0.8986 PLCC:0.9188 | Alignment SRCC:0.8883 PLCC:0.9005 | Q:0.9087 A:0.8944 QA:1.8031
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 13 finished | Loss:0.0644 Q:0.0313 A:0.0331
+Eval - Quality SRCC:0.8984 PLCC:0.9192 | Alignment SRCC:0.8880 PLCC:0.9011 | Q:0.9088 A:0.8945 QA:1.8033
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 14 finished | Loss:0.0630 Q:0.0306 A:0.0324
+Eval - Quality SRCC:0.8997 PLCC:0.9203 | Alignment SRCC:0.8834 PLCC:0.8951 | Q:0.9100 A:0.8893 QA:1.7993
+No improvement for 1/10 epochs
+Epoch 15 finished | Loss:0.0616 Q:0.0297 A:0.0319
+Eval - Quality SRCC:0.8969 PLCC:0.9192 | Alignment SRCC:0.8862 PLCC:0.9001 | Q:0.9081 A:0.8932 QA:1.8012
+No improvement for 2/10 epochs
+Epoch 16 finished | Loss:0.0601 Q:0.0292 A:0.0309
+Eval - Quality SRCC:0.8984 PLCC:0.9197 | Alignment SRCC:0.8816 PLCC:0.8960 | Q:0.9090 A:0.8888 QA:1.7978
+No improvement for 3/10 epochs
+Epoch 17 finished | Loss:0.0583 Q:0.0283 A:0.0299
+Eval - Quality SRCC:0.8995 PLCC:0.9206 | Alignment SRCC:0.8868 PLCC:0.9002 | Q:0.9101 A:0.8935 QA:1.8035
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 18 finished | Loss:0.0567 Q:0.0274 A:0.0293
+Eval - Quality SRCC:0.8994 PLCC:0.9199 | Alignment SRCC:0.8891 PLCC:0.9002 | Q:0.9097 A:0.8947 QA:1.8043
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 19 finished | Loss:0.0559 Q:0.0271 A:0.0288
+Eval - Quality SRCC:0.8995 PLCC:0.9211 | Alignment SRCC:0.8871 PLCC:0.8994 | Q:0.9103 A:0.8933 QA:1.8036
+No improvement for 1/10 epochs
+Epoch 20 finished | Loss:0.0531 Q:0.0262 A:0.0270
+Eval - Quality SRCC:0.8953 PLCC:0.9176 | Alignment SRCC:0.8868 PLCC:0.8999 | Q:0.9065 A:0.8934 QA:1.7998
+No improvement for 2/10 epochs
+Epoch 21 finished | Loss:0.0504 Q:0.0255 A:0.0250
+Eval - Quality SRCC:0.8997 PLCC:0.9211 | Alignment SRCC:0.8891 PLCC:0.9014 | Q:0.9104 A:0.8953 QA:1.8057
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 22 finished | Loss:0.0483 Q:0.0245 A:0.0239
+Eval - Quality SRCC:0.9017 PLCC:0.9229 | Alignment SRCC:0.8887 PLCC:0.9016 | Q:0.9123 A:0.8951 QA:1.8074
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 23 finished | Loss:0.0477 Q:0.0242 A:0.0236
+Eval - Quality SRCC:0.8988 PLCC:0.9205 | Alignment SRCC:0.8879 PLCC:0.9014 | Q:0.9097 A:0.8946 QA:1.8043
+No improvement for 1/10 epochs
+Epoch 24 finished | Loss:0.0467 Q:0.0237 A:0.0230
+Eval - Quality SRCC:0.9011 PLCC:0.9217 | Alignment SRCC:0.8906 PLCC:0.9029 | Q:0.9114 A:0.8968 QA:1.8082
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 25 finished | Loss:0.0457 Q:0.0232 A:0.0225
+Eval - Quality SRCC:0.8993 PLCC:0.9196 | Alignment SRCC:0.8904 PLCC:0.9028 | Q:0.9095 A:0.8966 QA:1.8061
+No improvement for 1/10 epochs
+Epoch 26 finished | Loss:0.0445 Q:0.0226 A:0.0219
+Eval - Quality SRCC:0.8999 PLCC:0.9210 | Alignment SRCC:0.8899 PLCC:0.9021 | Q:0.9104 A:0.8960 QA:1.8064
+No improvement for 2/10 epochs
+Epoch 27 finished | Loss:0.0437 Q:0.0222 A:0.0215
+Eval - Quality SRCC:0.9011 PLCC:0.9215 | Alignment SRCC:0.8920 PLCC:0.9048 | Q:0.9113 A:0.8984 QA:1.8097
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 28 finished | Loss:0.0427 Q:0.0216 A:0.0211
+Eval - Quality SRCC:0.8984 PLCC:0.9200 | Alignment SRCC:0.8898 PLCC:0.9030 | Q:0.9092 A:0.8964 QA:1.8057
+No improvement for 1/10 epochs
+Epoch 29 finished | Loss:0.0418 Q:0.0212 A:0.0206
+Eval - Quality SRCC:0.8991 PLCC:0.9200 | Alignment SRCC:0.8913 PLCC:0.9033 | Q:0.9096 A:0.8973 QA:1.8069
+No improvement for 2/10 epochs
+Epoch 30 finished | Loss:0.0413 Q:0.0209 A:0.0204
+Eval - Quality SRCC:0.8972 PLCC:0.9197 | Alignment SRCC:0.8895 PLCC:0.9041 | Q:0.9084 A:0.8968 QA:1.8052
+No improvement for 3/10 epochs
+Epoch 31 finished | Loss:0.0403 Q:0.0205 A:0.0198
+Eval - Quality SRCC:0.9015 PLCC:0.9218 | Alignment SRCC:0.8904 PLCC:0.9040 | Q:0.9117 A:0.8972 QA:1.8089
+No improvement for 4/10 epochs
+Epoch 32 finished | Loss:0.0392 Q:0.0198 A:0.0195
+Eval - Quality SRCC:0.8997 PLCC:0.9208 | Alignment SRCC:0.8920 PLCC:0.9050 | Q:0.9102 A:0.8985 QA:1.8087
+No improvement for 5/10 epochs
+Epoch 33 finished | Loss:0.0388 Q:0.0196 A:0.0192
+Eval - Quality SRCC:0.9000 PLCC:0.9216 | Alignment SRCC:0.8908 PLCC:0.9044 | Q:0.9108 A:0.8976 QA:1.8084
+No improvement for 6/10 epochs
+Epoch 34 finished | Loss:0.0379 Q:0.0191 A:0.0188
+Eval - Quality SRCC:0.8992 PLCC:0.9210 | Alignment SRCC:0.8916 PLCC:0.9047 | Q:0.9101 A:0.8982 QA:1.8083
+No improvement for 7/10 epochs
+Epoch 35 finished | Loss:0.0372 Q:0.0188 A:0.0184
+Eval - Quality SRCC:0.8999 PLCC:0.9212 | Alignment SRCC:0.8921 PLCC:0.9049 | Q:0.9106 A:0.8985 QA:1.8091
+No improvement for 8/10 epochs
+Epoch 36 finished | Loss:0.0367 Q:0.0185 A:0.0182
+Eval - Quality SRCC:0.8997 PLCC:0.9212 | Alignment SRCC:0.8916 PLCC:0.9041 | Q:0.9104 A:0.8978 QA:1.8083
+No improvement for 9/10 epochs
+Epoch 37 finished | Loss:0.0359 Q:0.0180 A:0.0178
+Eval - Quality SRCC:0.9004 PLCC:0.9215 | Alignment SRCC:0.8945 PLCC:0.9061 | Q:0.9110 A:0.9003 QA:1.8113
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_9/best.pth
+Epoch 38 finished | Loss:0.0353 Q:0.0178 A:0.0176
+Eval - Quality SRCC:0.8997 PLCC:0.9217 | Alignment SRCC:0.8889 PLCC:0.9014 | Q:0.9107 A:0.8951 QA:1.8058
+No improvement for 1/10 epochs
+Epoch 39 finished | Loss:0.0346 Q:0.0173 A:0.0173
+Eval - Quality SRCC:0.8990 PLCC:0.9209 | Alignment SRCC:0.8905 PLCC:0.9024 | Q:0.9100 A:0.8964 QA:1.8064
+No improvement for 2/10 epochs
+Epoch 40 finished | Loss:0.0343 Q:0.0172 A:0.0171
+Eval - Quality SRCC:0.8997 PLCC:0.9210 | Alignment SRCC:0.8909 PLCC:0.9039 | Q:0.9103 A:0.8974 QA:1.8078
+No improvement for 3/10 epochs
+Epoch 41 finished | Loss:0.0339 Q:0.0170 A:0.0169
+Eval - Quality SRCC:0.8980 PLCC:0.9196 | Alignment SRCC:0.8871 PLCC:0.8994 | Q:0.9088 A:0.8933 QA:1.8021
+No improvement for 4/10 epochs
+Epoch 42 finished | Loss:0.0337 Q:0.0167 A:0.0169
+Eval - Quality SRCC:0.9003 PLCC:0.9212 | Alignment SRCC:0.8913 PLCC:0.9036 | Q:0.9107 A:0.8974 QA:1.8082
+No improvement for 5/10 epochs
+Epoch 43 finished | Loss:0.0329 Q:0.0165 A:0.0164
+Eval - Quality SRCC:0.9003 PLCC:0.9214 | Alignment SRCC:0.8936 PLCC:0.9058 | Q:0.9108 A:0.8997 QA:1.8105
+No improvement for 6/10 epochs
+Epoch 44 finished | Loss:0.0323 Q:0.0162 A:0.0161
+Eval - Quality SRCC:0.8995 PLCC:0.9214 | Alignment SRCC:0.8927 PLCC:0.9059 | Q:0.9104 A:0.8993 QA:1.8098
+No improvement for 7/10 epochs
+Epoch 45 finished | Loss:0.0317 Q:0.0159 A:0.0158
+Eval - Quality SRCC:0.9007 PLCC:0.9220 | Alignment SRCC:0.8906 PLCC:0.9035 | Q:0.9113 A:0.8971 QA:1.8084
+No improvement for 8/10 epochs
+Epoch 46 finished | Loss:0.0312 Q:0.0157 A:0.0155
+Eval - Quality SRCC:0.9008 PLCC:0.9216 | Alignment SRCC:0.8910 PLCC:0.9032 | Q:0.9112 A:0.8971 QA:1.8084
+No improvement for 9/10 epochs
+Epoch 47 finished | Loss:0.0309 Q:0.0155 A:0.0154
+Eval - Quality SRCC:0.8988 PLCC:0.9208 | Alignment SRCC:0.8910 PLCC:0.9038 | Q:0.9098 A:0.8974 QA:1.8072
+No improvement for 10/10 epochs
+Early stopping at epoch 47 (QA score not improved for 10 epochs)
+Session 9 best epoch:37 | Q:0.9110 A:0.9003 QA:1.8113
+
+============================================================
+Session 10/10
+============================================================
+
+Epoch 0 finished | Loss:0.1451 Q:0.0661 A:0.0790
+Eval - Quality SRCC:0.8429 PLCC:0.8841 | Alignment SRCC:0.8239 PLCC:0.8394 | Q:0.8635 A:0.8317 QA:1.6952
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 1 finished | Loss:0.1154 Q:0.0532 A:0.0621
+Eval - Quality SRCC:0.8776 PLCC:0.9053 | Alignment SRCC:0.8541 PLCC:0.8697 | Q:0.8914 A:0.8619 QA:1.7534
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 2 finished | Loss:0.1054 Q:0.0495 A:0.0560
+Eval - Quality SRCC:0.8809 PLCC:0.9093 | Alignment SRCC:0.8575 PLCC:0.8703 | Q:0.8951 A:0.8639 QA:1.7590
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 3 finished | Loss:0.0985 Q:0.0465 A:0.0520
+Eval - Quality SRCC:0.8813 PLCC:0.9079 | Alignment SRCC:0.8689 PLCC:0.8844 | Q:0.8946 A:0.8767 QA:1.7713
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 4 finished | Loss:0.0925 Q:0.0439 A:0.0486
+Eval - Quality SRCC:0.8834 PLCC:0.9087 | Alignment SRCC:0.8700 PLCC:0.8849 | Q:0.8961 A:0.8774 QA:1.7735
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 5 finished | Loss:0.0880 Q:0.0420 A:0.0459
+Eval - Quality SRCC:0.8933 PLCC:0.9180 | Alignment SRCC:0.8775 PLCC:0.8891 | Q:0.9056 A:0.8833 QA:1.7889
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 6 finished | Loss:0.0838 Q:0.0401 A:0.0437
+Eval - Quality SRCC:0.8902 PLCC:0.9151 | Alignment SRCC:0.8790 PLCC:0.8912 | Q:0.9026 A:0.8851 QA:1.7878
+No improvement for 1/10 epochs
+Epoch 7 finished | Loss:0.0804 Q:0.0388 A:0.0416
+Eval - Quality SRCC:0.8931 PLCC:0.9189 | Alignment SRCC:0.8766 PLCC:0.8886 | Q:0.9060 A:0.8826 QA:1.7887
+No improvement for 2/10 epochs
+Epoch 8 finished | Loss:0.0775 Q:0.0377 A:0.0398
+Eval - Quality SRCC:0.8967 PLCC:0.9209 | Alignment SRCC:0.8813 PLCC:0.8934 | Q:0.9088 A:0.8874 QA:1.7962
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 9 finished | Loss:0.0743 Q:0.0362 A:0.0381
+Eval - Quality SRCC:0.8950 PLCC:0.9201 | Alignment SRCC:0.8800 PLCC:0.8930 | Q:0.9075 A:0.8865 QA:1.7941
+No improvement for 1/10 epochs
+Epoch 10 finished | Loss:0.0721 Q:0.0353 A:0.0367
+Eval - Quality SRCC:0.8991 PLCC:0.9223 | Alignment SRCC:0.8813 PLCC:0.8959 | Q:0.9107 A:0.8886 QA:1.7993
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 11 finished | Loss:0.0678 Q:0.0341 A:0.0337
+Eval - Quality SRCC:0.8983 PLCC:0.9215 | Alignment SRCC:0.8857 PLCC:0.8977 | Q:0.9099 A:0.8917 QA:1.8015
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 12 finished | Loss:0.0644 Q:0.0328 A:0.0317
+Eval - Quality SRCC:0.8938 PLCC:0.9200 | Alignment SRCC:0.8831 PLCC:0.8959 | Q:0.9069 A:0.8895 QA:1.7964
+No improvement for 1/10 epochs
+Epoch 13 finished | Loss:0.0622 Q:0.0319 A:0.0303
+Eval - Quality SRCC:0.8981 PLCC:0.9211 | Alignment SRCC:0.8873 PLCC:0.8987 | Q:0.9096 A:0.8930 QA:1.8026
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 14 finished | Loss:0.0599 Q:0.0309 A:0.0290
+Eval - Quality SRCC:0.8963 PLCC:0.9213 | Alignment SRCC:0.8845 PLCC:0.8989 | Q:0.9088 A:0.8917 QA:1.8005
+No improvement for 1/10 epochs
+Epoch 15 finished | Loss:0.0583 Q:0.0301 A:0.0282
+Eval - Quality SRCC:0.8962 PLCC:0.9215 | Alignment SRCC:0.8858 PLCC:0.8972 | Q:0.9089 A:0.8915 QA:1.8004
+No improvement for 2/10 epochs
+Epoch 16 finished | Loss:0.0563 Q:0.0290 A:0.0273
+Eval - Quality SRCC:0.8998 PLCC:0.9235 | Alignment SRCC:0.8909 PLCC:0.9035 | Q:0.9116 A:0.8972 QA:1.8088
+New best saved to: ./outputs_blip_dual_10splits_50k/fold_10/best.pth
+Epoch 17 finished | Loss:0.0549 Q:0.0284 A:0.0266
+Eval - Quality SRCC:0.8981 PLCC:0.9225 | Alignment SRCC:0.8881 PLCC:0.9015 | Q:0.9103 A:0.8948 QA:1.8050
+No improvement for 1/10 epochs
+Epoch 18 finished | Loss:0.0536 Q:0.0278 A:0.0258
+Eval - Quality SRCC:0.8977 PLCC:0.9219 | Alignment SRCC:0.8879 PLCC:0.9024 | Q:0.9098 A:0.8952 QA:1.8050
+No improvement for 2/10 epochs
+Epoch 19 finished | Loss:0.0522 Q:0.0272 A:0.0250
+Eval - Quality SRCC:0.8998 PLCC:0.9231 | Alignment SRCC:0.8877 PLCC:0.9018 | Q:0.9114 A:0.8947 QA:1.8061
+No improvement for 3/10 epochs
+Epoch 20 finished | Loss:0.0508 Q:0.0264 A:0.0245
+Eval - Quality SRCC:0.8976 PLCC:0.9220 | Alignment SRCC:0.8868 PLCC:0.8991 | Q:0.9098 A:0.8930 QA:1.8027
+No improvement for 4/10 epochs
+Epoch 21 finished | Loss:0.0494 Q:0.0255 A:0.0239
+Eval - Quality SRCC:0.8997 PLCC:0.9233 | Alignment SRCC:0.8869 PLCC:0.9012 | Q:0.9115 A:0.8940 QA:1.8055
+No improvement for 5/10 epochs
+Epoch 22 finished | Loss:0.0485 Q:0.0251 A:0.0234
+Eval - Quality SRCC:0.8986 PLCC:0.9232 | Alignment SRCC:0.8894 PLCC:0.9034 | Q:0.9109 A:0.8964 QA:1.8073
+No improvement for 6/10 epochs
+Epoch 23 finished | Loss:0.0474 Q:0.0244 A:0.0230
+Eval - Quality SRCC:0.8982 PLCC:0.9230 | Alignment SRCC:0.8867 PLCC:0.8996 | Q:0.9106 A:0.8931 QA:1.8037
+No improvement for 7/10 epochs
+Epoch 24 finished | Loss:0.0461 Q:0.0238 A:0.0223
+Eval - Quality SRCC:0.8999 PLCC:0.9236 | Alignment SRCC:0.8883 PLCC:0.9009 | Q:0.9117 A:0.8946 QA:1.8063
+No improvement for 8/10 epochs
+Epoch 25 finished | Loss:0.0455 Q:0.0236 A:0.0220
+Eval - Quality SRCC:0.9002 PLCC:0.9230 | Alignment SRCC:0.8878 PLCC:0.9012 | Q:0.9116 A:0.8945 QA:1.8061
+No improvement for 9/10 epochs
+Epoch 26 finished | Loss:0.0444 Q:0.0230 A:0.0214
+Eval - Quality SRCC:0.9004 PLCC:0.9235 | Alignment SRCC:0.8894 PLCC:0.9031 | Q:0.9120 A:0.8962 QA:1.8082
+No improvement for 10/10 epochs
+Early stopping at epoch 26 (QA score not improved for 10 epochs)
+Session 10 best epoch:16 | Q:0.9116 A:0.8972 QA:1.8088
+
+============================================================
+Average Quality  SRCC:0.9028 PLCC:0.9240
+Average Alignment SRCC:0.8911 PLCC:0.9041
+============================================================
+
